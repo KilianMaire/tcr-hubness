@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the methods note below."
+title: "Hubness in TCR distance spaces: a diagnostic, and what a one-line correction for it buys"
+abstract: >-
+  TCRdist over the paired variable domain is hub-dominated. This repository holds the
+  diagnostic, a one-line scale correction, and the measured bounds on what it buys,
+  including the negative results.
+type: software
+authors:
+  - family-names: Maire
+    given-names: Kilian
+    orcid: "https://orcid.org/0009-0002-7266-3252"
+    affiliation: "Department of Immunology and Microbiology, LEO Foundation Skin Immunology Research Center, University of Copenhagen, Denmark"
+repository-code: "https://github.com/KilianMaire/tcr-hubness"
+license: MIT
+keywords:
+  - T-cell receptor
+  - TCRdist
+  - hubness
+  - nearest-neighbour retrieval
+  - epitope specificity

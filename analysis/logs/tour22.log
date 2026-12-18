@@ -1,0 +1,20 @@
+McPAS humain apparie : 756 clonotypes, 53 ecartes pour ambiguite
+recouvrement avec l'echantillon VDJdb : 160 clonotypes (22.8 % de McPAS)
+apres retrait du recouvrement : 543 clonotypes
+domaine non reconstruit (gene absent d'ANARCI) : 0
+543 clonotypes, 29 epitopes, 12 allotypes CMH
+blocs (epitope x CMH) d'au moins 30 requetes : 7
+    FLCMKALLL|HLA-A*02:01        n=  78 taux de base 0.2082
+    GILGFVFTL|HLA-A*02           n=  41 taux de base 0.3963
+    GILGFVFTL|HLA-A*02:01        n= 115 taux de base 0.1992
+    GLCTLVAML|HLA-A*02:01        n=  48 taux de base 0.0358
+    LLWNGPMAV|HLA-A*02:01        n=  91 taux de base 0.1138
+    NLVPMVATV|HLA-A*02           n=  30 taux de base 0.3223
+    NLVPMVATV|HLA-A*02:01        n=  34 taux de base 0.0654
+
+=== McPAS-TCR, gain macro P@10, hors famille stricte, meme CMH ===
+  TCRdist        1.0253
+  echelle locale 1.5211   delta +0.4957 [+0.3634;+0.6693]  <-- IC exclut zero
+  TCRdist          asymetrie N_10 +1.4955  jamais tires 13 sur 543
+  echelle locale   asymetrie N_10 +0.1347  jamais tires 2 sur 543
+  nul a etiquettes permutees (20 tirages) : delta -0.0027 +/- 0.0477 ; observe a z = +10.4

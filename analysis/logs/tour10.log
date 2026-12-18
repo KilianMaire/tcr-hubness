@@ -1,0 +1,22 @@
+TCRdist (cadre IMGT)           gain macro 1.3720 [1.2403;1.5206]
+CDR3 aligne                    gain macro 1.4509 [1.3121;1.6130]
+echelle locale                 gain macro 1.6178 [1.4564;1.8056]
+CDR3 aligne + echelle locale   gain macro 1.6587 [1.4827;1.8573]
+poids de contact (complexes)   gain macro 1.4892 [1.3135;1.6736]
+contact + CDR3 aligne          gain macro 1.6034 [1.4327;1.8139]
+alpha seule                    gain macro 1.5773 [1.4058;1.7695]
+beta seule                     gain macro 1.4086 [1.2276;1.6106]
+
+gain par bloc :
+                     TCRdist (cadre IMGT)  CDR3 aligne  echelle locale  CDR3 aligne + echelle locale  poids de contact (complexes)  contact + CDR3 aligne  alpha seule  beta seule
+bloc                                                                                                                                                                              
+AVFDRKSDAK A1101|s1                  1.13         1.13            1.45                          1.44                          1.13                   1.08         1.18        1.14
+ELAGIGILTV A0201|s1                  1.20         1.39            1.41                          1.55                          1.56                   1.65         0.64        2.02
+ELAGIGILTV A0201|s2                  1.96         2.15            3.13                          3.72                          3.13                   3.33         3.72        2.94
+GILGFVFTL A0201|s1                   1.61         1.96            0.87                          0.96                          1.45                   2.09         2.51        0.80
+GILGFVFTL A0201|s2                   2.20         2.24            1.85                          1.95                          1.62                   2.24         2.29        1.00
+GLCTLVAML A0201|s2                   0.97         1.00            2.58                          2.25                          1.47                   1.28         0.97        1.75
+IVTDFSVIK A1101|s1                   1.15         1.09            1.31                          1.24                          1.24                   1.13         1.00        1.17
+KLGGALQAK A0301|s4                   1.00         1.00            1.00                          1.00                          1.01                   1.00         1.01        1.00
+RAKFKQLL B0801|s2                    1.49         1.50            1.46                          1.49                          1.46                   1.36         1.40        1.27
+RLRAEAQVK A0301|s4                   1.01         1.04            1.11                          1.01                          0.83                   0.86         1.04        1.01

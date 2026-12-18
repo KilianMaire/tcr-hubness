@@ -1,0 +1,23 @@
+
+########## dextrameres ITRAP : 5722 clonotypes ##########
+  10 blocs
+  cadre IMGT / BLOSUM62 (= TCRdist)      1.3720 -> 1.6178 delta +0.2457 [+0.1412;+0.3677] | asymetrie +1.26 -> +0.25  *
+  cadre IMGT / BLOSUM45                  1.4354 -> 1.6550 delta +0.2196 [+0.1134;+0.3405] | asymetrie +1.26 -> +0.26  *
+  cadre IMGT / PAM70                     1.3805 -> 1.6007 delta +0.2202 [+0.1130;+0.3452] | asymetrie +1.30 -> +0.31  *
+  cadre IMGT / identite                  1.3640 -> 1.6824 delta +0.3185 [+0.1672;+0.5002] | asymetrie +1.21 -> +0.25  *
+  CDR3 seuls, Levenshtein                1.5984 -> 1.7284 delta +0.1300 [-0.0274;+0.2893] | asymetrie +1.16 -> +0.29
+  CDR3 seuls, cosinus de 3-mers          1.5702 -> 1.7082 delta +0.1379 [+0.0365;+0.2579] | asymetrie +1.41 -> +0.38  *
+  poids de contact                       1.4892 -> 1.7899 delta +0.3008 [+0.1583;+0.4660] | asymetrie +1.12 -> +0.18  *
+  tcrdist3 (implementation officielle)   1.4407 -> 1.7351 delta +0.2944 [+0.1198;+0.4961] | asymetrie +1.19 -> +0.25  *
+
+########## VDJdb : 10214 clonotypes ##########
+  48 blocs
+  cadre IMGT / BLOSUM62 (= TCRdist)      1.4305 -> 1.5516 delta +0.1211 [+0.0734;+0.1970] | asymetrie +1.32 -> +0.31  *
+  cadre IMGT / BLOSUM45                  1.4782 -> 1.5765 delta +0.0984 [+0.0453;+0.1759] | asymetrie +1.34 -> +0.35  *
+  cadre IMGT / PAM70                     1.4898 -> 1.6072 delta +0.1174 [+0.0671;+0.1880] | asymetrie +1.36 -> +0.36  *
+  cadre IMGT / identite                  1.3984 -> 1.5346 delta +0.1362 [+0.0944;+0.1816] | asymetrie +1.22 -> +0.30  *
+  CDR3 seuls, Levenshtein                1.3599 -> 1.3879 delta +0.0280 [-0.0116;+0.0623] | asymetrie +1.47 -> +0.32
+  CDR3 seuls, cosinus de 3-mers          1.4219 -> 1.3677 delta -0.0543 [-0.1088;-0.0083] | asymetrie +1.62 -> +0.48
+  poids de contact                       1.4004 -> 1.5111 delta +0.1107 [+0.0518;+0.1729] | asymetrie +1.20 -> +0.27  *
+
+(* = IC apparie excluant zero)

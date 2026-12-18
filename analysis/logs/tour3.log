@@ -1,0 +1,41 @@
+86 emplacements (44 alpha + 42 beta)
+
+pli 0: apprentissage ['s1', 's3'], test ['s2', 's4'] ; 25,446 triplets
+  triplets deja bien ranges par TCRdist : 0.4811
+  triplets bien ranges apres apprentissage : 0.5566
+  TEST TCRdist  n=3532 base=0.4782 P@1=0.6410 P@10=0.6136 P@25=0.5939
+  TEST appris   n=3532 base=0.4782 P@1=0.6011 P@10=0.5689 P@25=0.5640
+    P@1: 0.6410 -> 0.6011  (-6.2 %)
+    P@10: 0.6136 -> 0.5689  (-7.3 %)
+    P@25: 0.5939 -> 0.5640  (-5.0 %)
+
+pli 1: apprentissage ['s2', 's4'], test ['s1', 's3'] ; 41,325 triplets
+  triplets deja bien ranges par TCRdist : 0.5344
+  triplets bien ranges apres apprentissage : 0.6164
+  TEST TCRdist  n=2190 base=0.2013 P@1=0.2685 P@10=0.2386 P@25=0.2281
+  TEST appris   n=2190 base=0.2013 P@1=0.2320 P@10=0.2415 P@25=0.2376
+    P@1: 0.2685 -> 0.2320  (-13.6 %)
+    P@10: 0.2386 -> 0.2415  (+1.2 %)
+    P@25: 0.2281 -> 0.2376  (+4.1 %)
+
+positions les plus renforcees (poids appris / poids TCRdist) :
+  B111.6     1.433 -> 6.069
+  A112.5     1.433 -> 6.056
+  A111.5     1.433 -> 6.048
+  A112.4     1.433 -> 6.048
+  A111.4     1.433 -> 5.981
+  A112.3     1.433 -> 5.981
+  B111.5     1.433 -> 5.918
+  B112.5     1.433 -> 5.918
+  B112.4     1.433 -> 5.875
+  B111.4     1.433 -> 5.796
+  A111.3     1.433 -> 5.681
+  B112.3     1.433 -> 5.410
+  B111.3     1.433 -> 4.381
+  A112.2     1.433 -> 3.506
+  B112.2     1.433 -> 1.476
+  B105.0     1.433 -> 0.946
+  A114.0     1.433 -> 0.495
+  B58.0      0.478 -> 0.431
+  A28.0      0.478 -> 0.328
+  A57.0      0.478 -> 0.318

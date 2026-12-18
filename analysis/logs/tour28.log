@@ -1,0 +1,28 @@
+  ATDALMTGF    TCRdist (cadre IMGT): 0.897->0.941  CDR3 Levenshtein a+b: 0.823->0.821  SCEPTR: 0.912->0.927
+  CINGVCWTV    TCRdist (cadre IMGT): 0.788->0.852  CDR3 Levenshtein a+b: 0.699->0.741  SCEPTR: 0.839->0.855
+  GILGFVFTL    TCRdist (cadre IMGT): 0.912->0.924  CDR3 Levenshtein a+b: 0.898->0.872  SCEPTR: 0.916->0.917
+  GLCTLVAML    TCRdist (cadre IMGT): 0.981->0.970  CDR3 Levenshtein a+b: 0.900->0.947  SCEPTR: 0.966->0.939
+  GPRLGVRAT    TCRdist (cadre IMGT): 0.818->0.834  CDR3 Levenshtein a+b: 0.865->0.863  SCEPTR: 0.840->0.859
+  HPVTKYIM     TCRdist (cadre IMGT): 0.802->0.838  CDR3 Levenshtein a+b: 0.707->0.766  SCEPTR: 0.816->0.814
+  KSKRTPMGF    TCRdist (cadre IMGT): 0.925->0.968  CDR3 Levenshtein a+b: 0.835->0.863  SCEPTR: 0.879->0.893
+  LLWNGPMAV    TCRdist (cadre IMGT): 0.889->0.855  CDR3 Levenshtein a+b: 0.845->0.829  SCEPTR: 0.859->0.854
+  LTDEMIAQY    TCRdist (cadre IMGT): 0.725->0.752  CDR3 Levenshtein a+b: 0.729->0.733  SCEPTR: 0.706->0.763
+  NLVPMVATV    TCRdist (cadre IMGT): 0.635->0.738  CDR3 Levenshtein a+b: 0.642->0.720  SCEPTR: 0.703->0.781
+  NQKLIANQF    TCRdist (cadre IMGT): 0.448->0.514  CDR3 Levenshtein a+b: 0.393->0.437  SCEPTR: 0.420->0.444
+  NYNYLYRLF    TCRdist (cadre IMGT): 0.945->0.923  CDR3 Levenshtein a+b: 0.982->0.982  SCEPTR: 0.909->0.906
+  RAQAPPPSW    TCRdist (cadre IMGT): 0.862->0.904  CDR3 Levenshtein a+b: 0.842->0.854  SCEPTR: 0.864->0.847
+  SPRWYFYYL    TCRdist (cadre IMGT): 0.759->0.821  CDR3 Levenshtein a+b: 0.715->0.773  SCEPTR: 0.798->0.814
+  TPRVTGGGAM   TCRdist (cadre IMGT): 0.867->0.901  CDR3 Levenshtein a+b: 0.762->0.694  SCEPTR: 0.946->0.915
+  TTDPSFLGRY   TCRdist (cadre IMGT): 0.736->0.766  CDR3 Levenshtein a+b: 0.657->0.690  SCEPTR: 0.730->0.753
+  YLQPRTFLL    TCRdist (cadre IMGT): 0.766->0.773  CDR3 Levenshtein a+b: 0.754->0.766  SCEPTR: 0.773->0.780
+
+=== IMMREP22, 17 epitopes, plus proche positif, correction INDUCTIVE ===
+metrique de base             brut   corrige    delta  ameliore  Wilcoxon
+TCRdist (cadre IMGT)       0.8091    0.8394  +0.0303    14/17   p = 0.002579
+CDR3 Levenshtein a+b       0.7675    0.7853  +0.0179    11/17   p = 0.05572
+SCEPTR                     0.8162    0.8271  +0.0109    11/17   p = 0.1901
+
+  sur les 51 paires (metrique x epitope) : 36 ameliorees, delta median +0.0161
+  le gain suit-il la structure de hub du depart ? Spearman(asymetrie brute, delta) = -0.052, p = 0.7192
+
+  repere publie (evaluation/microaucs.csv) : tcrexab 0,8473 (1er), TCRGP 0,8468 (2e), tcrdist3 0,8403 (3e), hasard 0,4901

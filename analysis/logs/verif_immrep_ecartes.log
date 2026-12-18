@@ -1,0 +1,25 @@
+banc : /Users/fzd181/Desktop/Projects/tcr-structural/data_external/immrep22
+17 epitopes avec les trois fichiers ; 17 notes par le tour 23
+
+  epitope       train lu   garde  ecarte   test lu   garde  ecarte  controle
+  ATDALMTGF          624     620       4       155     155       0  ok
+  CINGVCWTV         1099    1095       4       275     273       2  ok
+  GILGFVFTL         3264    3257       7       812     810       2  ok
+  GLCTLVAML          878     872       6       220     220       0  ok
+  GPRLGVRAT          244     242       2        62      62       0  ok
+  HPVTKYIM           288     288       0        72      71       1  ok
+  KSKRTPMGF          513     511       2       129     129       0  ok
+  LLWNGPMAV         1128    1125       3       282     282       0  ok
+  LTDEMIAQY          600     600       0       150     148       2  ok
+  NLVPMVATV         1646    1639       7       411     407       4  ok
+  NQKLIANQF          340     338       2        86      86       0  ok
+  NYNYLYRLF          268     267       1        68      67       1  ok
+  RAQAPPPSW          216     216       0        54      54       0  ok
+  SPRWYFYYL          556     555       1       140     140       0  ok
+  TPRVTGGGAM         273     272       1        69      69       0  ok
+  TTDPSFLGRY        1161    1157       4       291     290       1  ok
+  YLQPRTFLL         1603    1597       6       399     398       1  ok
+
+  sur les 17 epitopes notes :
+    entrainement  14701 lus, 14651 gardes, 50 ecartes (0.34 %)
+    test          3675 lus, 3661 gardes, 14 ecartes (0.38 %)

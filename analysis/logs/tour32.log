@@ -1,0 +1,23 @@
+
+########## dextrameres ITRAP ##########
+  blocs d'au moins 40 requetes : 10 ; retenus apres la regle 0 < taux de base <= 0,90 : 9
+    ecarte : KLGGALQAK A0301|s4                   n=1050 taux de base 0.9342
+  tous les blocs (lecture publiee)    10 blocs  1.3720 -> 1.6178  delta +0.2457  IC blocs [-0.1274 ; +0.6974]  <-- contient zero  (6/10 blocs ameliores)
+  regle appliquee                      9 blocs  1.4131 -> 1.6865  delta +0.2734  IC blocs [-0.1469 ; +0.7750]  <-- contient zero  (6/9 blocs ameliores)
+
+########## VDJdb ##########
+  blocs d'au moins 40 requetes : 48 ; retenus apres la regle 0 < taux de base <= 0,90 : 41
+    ecarte : DATYQRTRALVR|HLA-A*68:01             n= 100 taux de base 1.0000
+    ecarte : HPVTKYIM|HLA-A*08:01                 n=  60 taux de base 1.0000
+    ecarte : NQKLIANQF|HLA-B*15:01                n= 225 taux de base 1.0000
+    ecarte : QYIKWPWYI|HLA-A*24:01                n=  58 taux de base 1.0000
+    ecarte : SLFFSAQPFEITAST|HLA-DRA*01:01:01     n= 104 taux de base 1.0000
+    ecarte : TFEYVSQPFLMDLE|HLA-DPA1*01:03        n= 348 taux de base 1.0000
+    ecarte : SLLMWITQV|HLA-A*02:01                n= 350 taux de base 0.0000
+  tous les blocs (lecture publiee)    48 blocs  1.4305 -> 1.5516  delta +0.1211  IC blocs [+0.0054 ; +0.2595]  (26/48 blocs ameliores)
+  regle appliquee                     41 blocs  1.5284 -> 1.6702  delta +0.1418  IC blocs [+0.0079 ; +0.3016]  (26/41 blocs ameliores)
+
+########## McPAS-TCR ##########
+  blocs d'au moins 30 requetes : 7 ; retenus apres la regle 0 < taux de base <= 0,90 : 7
+  tous les blocs (lecture publiee)     7 blocs  1.0253 -> 1.5211  delta +0.4957  IC blocs [+0.1068 ; +0.9634]  (6/7 blocs ameliores)
+  regle appliquee                      7 blocs  1.0253 -> 1.5211  delta +0.4957  IC blocs [+0.1068 ; +0.9634]  (6/7 blocs ameliores)

@@ -1,0 +1,21 @@
+
+=== regime : hors famille stricte ===
+  P@1   (10 blocs) : TCRdist 1.968 | les trois 2.018 | sans contacts 1.317 | sans alignement 2.874 | sans echelle locale 1.659
+  P@5   (10 blocs) : TCRdist 1.518 | les trois 1.820 | sans contacts 1.670 | sans alignement 1.904 | sans echelle locale 1.705
+  P@10  (10 blocs) : TCRdist 1.372 | les trois 1.711 | sans contacts 1.659 | sans alignement 1.790 | sans echelle locale 1.603
+  P@25  (10 blocs) : TCRdist 1.276 | les trois 1.533 | sans contacts 1.485 | sans alignement 1.695 | sans echelle locale 1.501
+  P@50  (10 blocs) : TCRdist 1.186 | les trois 1.454 | sans contacts 1.389 | sans alignement 1.537 | sans echelle locale 1.366
+
+=== regime : gene V different ===
+  P@1   (10 blocs) : TCRdist 2.025 | les trois 2.229 | sans contacts 1.579 | sans alignement 3.373 | sans echelle locale 1.825
+  P@5   (10 blocs) : TCRdist 1.704 | les trois 1.847 | sans contacts 1.800 | sans alignement 2.079 | sans echelle locale 1.849
+  P@10  (10 blocs) : TCRdist 1.563 | les trois 1.752 | sans contacts 1.839 | sans alignement 1.884 | sans echelle locale 1.728
+  P@25  (10 blocs) : TCRdist 1.378 | les trois 1.617 | sans contacts 1.563 | sans alignement 1.709 | sans echelle locale 1.572
+  P@50  (10 blocs) : TCRdist 1.287 | les trois 1.476 | sans contacts 1.460 | sans alignement 1.577 | sans echelle locale 1.422
+
+=== regime : toutes paires (meme donneur) ===
+  P@1   (10 blocs) : TCRdist 5.373 | les trois 4.642 | sans contacts 5.184 | sans alignement 5.636 | sans echelle locale 4.463
+  P@5   (10 blocs) : TCRdist 4.834 | les trois 3.652 | sans contacts 4.579 | sans alignement 4.785 | sans echelle locale 3.555
+  P@10  (10 blocs) : TCRdist 4.366 | les trois 3.267 | sans contacts 4.252 | sans alignement 4.465 | sans echelle locale 3.161
+  P@25  (10 blocs) : TCRdist 3.742 | les trois 2.844 | sans contacts 3.692 | sans alignement 3.710 | sans echelle locale 2.754
+  P@50  (10 blocs) : TCRdist 3.236 | les trois 2.480 | sans contacts 3.294 | sans alignement 3.248 | sans echelle locale 2.382

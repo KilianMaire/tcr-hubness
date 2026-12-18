@@ -1,0 +1,16 @@
+
+### dextrameres ITRAP — nul à étiquettes permutées dans le donneur, 20 tirages
+  OBSERVE : TCRdist 1.3720 -> echelle locale 1.6178  delta +0.2457 (10 blocs)
+  NUL     : TCRdist 0.9975 +/- 0.0469 | echelle locale 1.0116 +/- 0.0632
+  NUL delta : +0.0141 +/- 0.0447 (etendue -0.0594 a +0.0978)
+  le delta observe est a z = +5.2 du nul
+
+### VDJdb — nul à étiquettes permutées dans le donneur, 20 tirages
+  OBSERVE : TCRdist 1.4305 -> echelle locale 1.5516  delta +0.1211 (48 blocs)
+  NUL     : TCRdist 1.0065 +/- 0.0162 | echelle locale 1.0039 +/- 0.0158
+  NUL delta : -0.0026 +/- 0.0114 (etendue -0.0247 a +0.0253)
+  le delta observe est a z = +10.9 du nul
+
+### VDJdb — scission en 2 moitiés d'épitopes disjointes (46 épitopes)
+  moitié 0 : 4713 clonotypes, 23 épitopes, 23 blocs | 1.2592 -> 1.3975  delta +0.1383
+  moitié 1 : 5501 clonotypes, 23 épitopes, 24 blocs | 1.3548 -> 1.4644  delta +0.1095

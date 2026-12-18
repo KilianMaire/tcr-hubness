@@ -1,0 +1,8 @@
+
+########## dextrameres ITRAP : 5722 clonotypes, 10 blocs ##########
+  SCEPTR                     1.3031                              asym +1.0273  jamais tires 11 sur 5722
+  SCEPTR + echelle locale    1.4832 delta +0.1802 [+0.0769;+0.3036]  <-- IC exclut zero  asym +0.1353  jamais tires 4 sur 5722
+
+########## VDJdb : 10214 clonotypes, 48 blocs ##########
+  SCEPTR                     1.3617                              asym +1.2517  jamais tires 12 sur 10214
+  SCEPTR + echelle locale    1.3489 delta -0.0128 [-0.0434;+0.0177]  asym +0.2642  jamais tires 5 sur 10214

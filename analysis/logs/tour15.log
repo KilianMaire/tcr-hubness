@@ -1,0 +1,23 @@
+  TCRdist / s1 fait
+  TCRdist / s2 fait
+  TCRdist / s4 fait
+  contacts / s1 fait
+  contacts / s2 fait
+  contacts / s4 fait
+
+trie par ARI :
+distance         transformation  K    ARI    AMI
+contacts                  brute 4x 0.2023 0.1942
+ TCRdist                  brute 4x 0.1810 0.2008
+contacts                  brute 8x 0.1624 0.2025
+contacts         rang symetrise 2x 0.1475 0.1810
+ TCRdist                  brute 8x 0.1412 0.1933
+ TCRdist         rang symetrise 2x 0.1382 0.1795
+contacts                  brute 2x 0.1267 0.1152
+ TCRdist         rang symetrise 4x 0.1229 0.1863
+contacts         rang symetrise 4x 0.1208 0.1897
+ TCRdist                  brute 2x 0.1117 0.1340
+contacts         rang symetrise 8x 0.0738 0.1833
+contacts voisins partages (SNN) 2x 0.0690 0.1713
+ TCRdist voisins partages (SNN) 2x 0.0645 0.1722
+ TCRdist         rang symetrise 8x 0.0615 0.1738

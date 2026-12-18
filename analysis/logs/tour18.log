@@ -1,0 +1,44 @@
+
+########## dextrameres ITRAP : 5722 clonotypes, 43 etiquettes ##########
+blocs retenus par profondeur : P@1 10, P@5 10, P@10 10, P@25 10, P@50 10
+  gain macro par profondeur (TCRdist -> echelle locale k=20) :
+    P@1   1.9678 -> 2.5296  (+28.5 %)
+    P@5   1.5182 -> 1.9133  (+26.0 %)
+    P@10  1.3720 -> 1.6178  (+17.9 %)
+    P@25  1.2758 -> 1.5305  (+20.0 %)
+    P@50  1.1865 -> 1.4490  (+22.1 %)
+  sensibilite au reglage k de l'echelle (gain macro P@10) :
+    k=5    1.6350
+    k=10   1.6008
+    k=20   1.6178
+    k=40   1.6721
+    k=80   1.6569
+    k=160  1.6220
+  structure de hub, N_10 (asymetrie, maximum, jamais tires) :
+    TCRdist          asymetrie +1.2573  N_max 66  jamais tires 178 sur 5722
+    echelle locale   asymetrie +0.2472  N_max 28  jamais tires 13 sur 5722
+  clusterisation (lien moyen dans chaque bloc de donneur/allele, K = 4x) :
+    TCRdist          ARI 0.1810  AMI 0.2008
+    echelle locale   ARI 0.0372  AMI 0.1595
+
+########## VDJdb : 10214 clonotypes, 46 etiquettes ##########
+blocs retenus par profondeur : P@1 48, P@5 48, P@10 48, P@25 47, P@50 44
+  gain macro par profondeur (TCRdist -> echelle locale k=20) :
+    P@1   1.5511 -> 1.6623  (+7.2 %)
+    P@5   1.5086 -> 1.6507  (+9.4 %)
+    P@10  1.4305 -> 1.5516  (+8.5 %)
+    P@25  1.3123 -> 1.4377  (+9.6 %)
+    P@50  1.2379 -> 1.3914  (+12.4 %)
+  sensibilite au reglage k de l'echelle (gain macro P@10) :
+    k=5    1.4882
+    k=10   1.5360
+    k=20   1.5516
+    k=40   1.5857
+    k=80   1.5916
+    k=160  1.5902
+  structure de hub, N_10 (asymetrie, maximum, jamais tires) :
+    TCRdist          asymetrie +1.3250  N_max 70  jamais tires 343 sur 10214
+    echelle locale   asymetrie +0.3090  N_max 33  jamais tires 22 sur 10214
+  clusterisation (lien moyen dans chaque bloc de donneur/allele, K = 4x) :
+    TCRdist          ARI 0.0756  AMI 0.1612
+    echelle locale   ARI 0.1442  AMI 0.2418

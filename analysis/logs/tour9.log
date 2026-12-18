@@ -1,0 +1,30 @@
+
+pli 0 : apprentissage ['s1', 's3'], test ['s2', 's4']
+  beta/alpha = 0.0   P@10 apprentissage 0.2616
+  beta/alpha = 0.1   P@10 apprentissage 0.2582
+  beta/alpha = 0.25  P@10 apprentissage 0.2552
+  beta/alpha = 0.5   P@10 apprentissage 0.2492
+  beta/alpha = 0.75  P@10 apprentissage 0.2413
+  beta/alpha = 1.0   P@10 apprentissage 0.2385
+  beta/alpha = 1.5   P@10 apprentissage 0.2331
+  beta/alpha = 2.0   P@10 apprentissage 0.2306
+  beta/alpha = 4.0   P@10 apprentissage 0.2256
+  retenu beta/alpha = 0.0
+  TEST TCRdist  P@1=0.6416 P@10=0.6138 P@25=0.5939
+  TEST asymetr. P@1=0.6183 P@10=0.6074 P@25=0.6004
+  delta P@10 = -0.0064 [-0.0122;-0.0003]  <-- IC exclut zero
+
+pli 1 : apprentissage ['s2', 's4'], test ['s1', 's3']
+  beta/alpha = 0.0   P@10 apprentissage 0.6074
+  beta/alpha = 0.1   P@10 apprentissage 0.6000
+  beta/alpha = 0.25  P@10 apprentissage 0.6022
+  beta/alpha = 0.5   P@10 apprentissage 0.6093
+  beta/alpha = 0.75  P@10 apprentissage 0.6146
+  beta/alpha = 1.0   P@10 apprentissage 0.6138
+  beta/alpha = 1.5   P@10 apprentissage 0.6050
+  beta/alpha = 2.0   P@10 apprentissage 0.5906
+  beta/alpha = 4.0   P@10 apprentissage 0.5595
+  retenu beta/alpha = 0.75
+  TEST TCRdist  P@1=0.2689 P@10=0.2385 P@25=0.2280
+  TEST asymetr. P@1=0.2639 P@10=0.2413 P@25=0.2330
+  delta P@10 = +0.0028 [-0.0002;+0.0058]

@@ -1,0 +1,11 @@
+VDJdb : 75766 clonotypes apparies -> 74208 apres retrait des ambigus
+apres seuil 60 et plafond 350 : 10337 clonotypes, 46 epitopes, 23 alleles
+domaine non reconstruit : 123
+10214 clonotypes, 46 epitopes, 23 alleles
+blocs (epitope x allele) d'au moins 40 requetes : 48
+
+=== VDJdb, gain macro P@10, hors famille stricte, meme allele ===
+TCRdist                      1.4305
+contacts                     1.4004 delta -0.0301 [-0.1071;+0.0612]
+echelle locale               1.5516 delta +0.1211 [+0.0734;+0.1965]  <-- IC exclut zero
+contacts + echelle locale    1.5111 delta +0.0806 [+0.0067;+0.1769]  <-- IC exclut zero

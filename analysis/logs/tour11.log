@@ -1,0 +1,14 @@
+TCRdist (reference)            gain macro 1.3720
+CDR3 aligne                    gain macro 1.4509 delta +0.0789 [-0.0672;+0.2230] | un bloc retire : delta de +0.0482 a +0.0951
+echelle locale (k=20)          gain macro 1.6178 delta +0.2457 [+0.1417;+0.3638] | un bloc retire : delta de +0.0949 a +0.3553  <-- IC exclut zero
+CDR3 aligne + echelle locale   gain macro 1.6587 delta +0.2867 [+0.1493;+0.4427] | un bloc retire : delta de +0.1228 a +0.3905  <-- IC exclut zero
+poids de contact               gain macro 1.4892 delta +0.1171 [-0.0155;+0.2608] | un bloc retire : delta de -0.0004 a +0.1950
+contact + aligne + echelle     gain macro 1.7106 delta +0.3386 [+0.1939;+0.4973] | un bloc retire : delta de +0.0935 a +0.4159  <-- IC exclut zero
+
+sensibilite au reglage k de l'echelle locale (aucun k n'a ete choisi) :
+  k=5    gain macro (aligne + echelle) 1.6064
+  k=10   gain macro (aligne + echelle) 1.6297
+  k=20   gain macro (aligne + echelle) 1.6587
+  k=40   gain macro (aligne + echelle) 1.6708
+  k=60   gain macro (aligne + echelle) 1.6500
+  k=100  gain macro (aligne + echelle) 1.5763

@@ -1,0 +1,20 @@
+clonotypes ecartes (3Di absent ou de longueur differente) : 0
+5722 clonotypes gardes sur 5722, 43 pMHC
+
+=== recuperation, gain macro P@10, regime hors famille stricte (10 blocs) ===
+AA (= TCRdist)                                 1.3720
+3Di, poids TCRdist                             1.2197 delta -0.1524 [-0.3176;+0.0075]
+3Di, poids de contact                          1.2635 delta -0.1086 [-0.2588;+0.0498]
+AA + 3Di (poids TCRdist)                       1.3996 delta +0.0276 [-0.1026;+0.1783]
+contacts AA + contacts 3Di                     1.4302 delta +0.0582 [-0.0879;+0.2228]
+contacts AA + echelle locale (champion actuel) 1.7899 delta +0.4179 [+0.2444;+0.6175]  <-- IC exclut zero
+contacts AA + 3Di + echelle locale             1.6313 delta +0.2593 [+0.0722;+0.4662]  <-- IC exclut zero
+
+=== clusterisation, lien moyen dans chaque donneur, contre le pMHC ===
+AA (= TCRdist)                                 ARI=0.1810 AMI=0.2008
+3Di, poids TCRdist                             ARI=0.0532 AMI=0.1093
+3Di, poids de contact                          ARI=0.0431 AMI=0.0938
+AA + 3Di (poids TCRdist)                       ARI=0.1288 AMI=0.1720
+contacts AA + contacts 3Di                     ARI=0.1132 AMI=0.1430
+contacts AA + echelle locale (champion actuel) ARI=0.0331 AMI=0.1647
+contacts AA + 3Di + echelle locale             ARI=0.0236 AMI=0.1481

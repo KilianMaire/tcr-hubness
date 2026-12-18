@@ -1,0 +1,21 @@
+
+########## dextrameres ITRAP : 5722 clonotypes, 10 blocs ##########
+  TCRdist                        1.3720                              asym +1.2573  jamais tires 178
+  echelle locale k=20            1.6178 delta +0.2457 [+0.1417;+0.3638]  asym +0.2472  jamais tires 13
+  candidat seul d/sqrt(s_j)      1.6178 delta +0.2457 [+0.1417;+0.3638]  asym +0.2473  jamais tires 13
+  NICDM k=20                     1.6207 delta +0.2486 [+0.1378;+0.3798]  asym +0.1499  jamais tires 6
+  proximite mutuelle             1.5864 delta +0.2144 [+0.1282;+0.3100]  asym +0.1912  jamais tires 16
+  TEMOIN echelle globale         1.5562 delta +0.1842 [+0.1073;+0.2720]  asym +1.0701  jamais tires 76
+
+########## VDJdb : 10214 clonotypes, 48 blocs ##########
+  TCRdist                        1.4305                              asym +1.3250  jamais tires 343
+  echelle locale k=20            1.5516 delta +0.1211 [+0.0734;+0.1965]  asym +0.3090  jamais tires 22
+  candidat seul d/sqrt(s_j)      1.5516 delta +0.1211 [+0.0734;+0.1965]  asym +0.3088  jamais tires 22
+  NICDM k=20                     1.4986 delta +0.0681 [+0.0189;+0.1434]  asym +0.2487  jamais tires 11
+  proximite mutuelle             1.5488 delta +0.1183 [+0.0820;+0.1766]  asym +0.3464  jamais tires 29
+  TEMOIN echelle globale         1.4992 delta +0.0687 [+0.0396;+0.1143]  asym +1.1833  jamais tires 150
+
+Lecture. Le candidat seul reproduit l'echelle locale au chiffre pres : au rang, le facteur de requete s'annule.
+Deux autres reductions de hubness gagnent aussi, donc l'effet est une propriete de l'espace et non de cet estimateur.
+Le temoin global, une seule valeur par recepteur et aucun voisin consulte, egale l'echelle locale sur le gain macro
+en laissant la structure de hub intacte : cette mesure ne separe donc pas les deux mecanismes, il faut lire l'AUC IMMREP22 avec.

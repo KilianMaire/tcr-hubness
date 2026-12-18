@@ -1,0 +1,50 @@
+
+########## dextrameres ITRAP : 5722 recepteurs ##########
+  paires candidates : apparie 27,577,904 ; beta seule 29,700,028 (1.1x plus, le controle est plus permissif)
+
+--- dextrameres ITRAP : diagnostic de hubness ---
+    apparie     asymetrie de N10 +1.2860 -> +0.2540 ; jamais retrouves   178 ->    13  (sur 5722)
+    BETA SEULE  asymetrie de N10 +8.3377 -> +9.3480 ; jamais retrouves   797 ->   666  (sur 5722)
+  apparie (repere)    9 blocs  1.4131 -> 1.6865  delta +0.2734  [-0.1469 ; +0.7750]   <-- contient zero  (6/9 blocs)
+  BETA SEULE          9 blocs  1.5482 -> 1.6736  delta +0.1253  [-0.0371 ; +0.3183]   <-- contient zero  (7/9 blocs)
+
+########## VDJdb : 10214 recepteurs ##########
+  paires candidates : apparie 88,137,058 ; beta seule 96,377,164 (1.1x plus, le controle est plus permissif)
+
+--- VDJdb : diagnostic de hubness ---
+    apparie     asymetrie de N10 +1.3319 -> +0.3097 ; jamais retrouves   345 ->    23  (sur 10214)
+    BETA SEULE  asymetrie de N10 +2.5287 -> +3.3127 ; jamais retrouves   570 ->   261  (sur 10214)
+  apparie (repere)   41 blocs  1.5284 -> 1.6702  delta +0.1418  [+0.0079 ; +0.3016]  (26/41 blocs)
+  BETA SEULE         41 blocs  1.5034 -> 1.4553  delta -0.0481  [-0.2602 ; +0.1048]   <-- contient zero  (21/41 blocs)
+
+########## McPAS-TCR : 543 recepteurs ##########
+  paires candidates : apparie 243,254 ; beta seule 260,010 (1.1x plus, le controle est plus permissif)
+
+--- McPAS-TCR : diagnostic de hubness ---
+    apparie     asymetrie de N10 +1.4874 -> +0.1392 ; jamais retrouves    13 ->     2  (sur 543)
+    BETA SEULE  asymetrie de N10 +1.7716 -> +0.4126 ; jamais retrouves    18 ->     9  (sur 543)
+  apparie (repere)    5 blocs  0.9783 -> 1.3675  delta +0.3892  [-0.0714 ; +1.0076]   <-- contient zero  (4/5 blocs)
+  BETA SEULE          5 blocs  1.1209 -> 1.3497  delta +0.2288  [-0.1533 ; +0.6253]   <-- contient zero  (3/5 blocs)
+
+########## IMMREP22, inductif, apparie contre beta seule ##########
+  ATDALMTGF    apparie 0.8974->0.9407   beta 0.7955->0.8488
+  CINGVCWTV    apparie 0.7885->0.8519   beta 0.6399->0.7234
+  GILGFVFTL    apparie 0.9116->0.9239   beta 0.9014->0.9105
+  GLCTLVAML    apparie 0.9809->0.9696   beta 0.9035->0.9239
+  GPRLGVRAT    apparie 0.8182->0.8342   beta 0.7255->0.7077
+  HPVTKYIM     apparie 0.8016->0.8376   beta 0.6843->0.6667
+  KSKRTPMGF    apparie 0.9246->0.9681   beta 0.9444->0.9681
+  LLWNGPMAV    apparie 0.8891->0.8551   beta 0.8533->0.8263
+  LTDEMIAQY    apparie 0.7247->0.7515   beta 0.7320->0.7636
+  NLVPMVATV    apparie 0.6354->0.7376   beta 0.6004->0.6769
+  NQKLIANQF    apparie 0.4479->0.5136   beta 0.4070->0.4554
+  NYNYLYRLF    apparie 0.9455->0.9227   beta 0.9652->0.9424
+  RAQAPPPSW    apparie 0.8617->0.9037   beta 0.8593->0.7975
+  SPRWYFYYL    apparie 0.7586->0.8208   beta 0.7293->0.7839
+  TPRVTGGGAM   apparie 0.8670->0.9006   beta 0.9035->0.9561
+  TTDPSFLGRY   apparie 0.7360->0.7659   beta 0.7171->0.7438
+  YLQPRTFLL    apparie 0.7660->0.7728   beta 0.7241->0.7446
+
+  17 epitopes
+  apparie  AUC 0.8091 -> 0.8394  delta +0.0303  ameliore 14/17  p = 0.002579
+  beta     AUC 0.7697 -> 0.7906  delta +0.0208  ameliore 12/17  p = 0.05054

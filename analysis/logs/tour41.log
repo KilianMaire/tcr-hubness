@@ -1,0 +1,40 @@
+
+########## dextrameres ITRAP : 5722 recepteurs, 4 donneurs ##########
+  [A] defaut triangulaire, par donneur
+      TCRdist                violation max 0.000015 ; triples violants 0.004 % en moyenne par donneur  (2 donneurs exacts, 2 echantillonnes)
+      echelle locale k=20    violation max 9.091736 ; triples violants 0.252 % en moyenne par donneur  (2 donneurs exacts, 2 echantillonnes)
+  [B] reparations et relecture
+      TCRdist                      gain macro +0.0000  K=1x ARI=0.0065 AMI=0.0324  K=2x ARI=0.1107 AMI=0.1330  K=4x ARI=0.1793 AMI=0.1988  K=8x ARI=0.1399 AMI=0.1913  K=16x ARI=0.1022 AMI=0.1883
+      echelle locale k=20          gain macro +0.2734  K=1x ARI=0.0590 AMI=0.1864  K=2x ARI=0.0631 AMI=0.1702  K=4x ARI=0.0367 AMI=0.1579  K=8x ARI=0.0206 AMI=0.1542  K=16x ARI=0.0107 AMI=0.1403
+      R_add constante +9.0917      gain macro +0.2734  K=1x ARI=0.0590 AMI=0.1864  K=2x ARI=0.0631 AMI=0.1702  K=4x ARI=0.0367 AMI=0.1579  K=8x ARI=0.0206 AMI=0.1542  K=16x ARI=0.0107 AMI=0.1403
+      R_clo fermeture metrique     gain macro +0.2626  K=1x ARI=0.0590 AMI=0.1864  K=2x ARI=0.0631 AMI=0.1702  K=4x ARI=0.0391 AMI=0.1592  K=8x ARI=0.0206 AMI=0.1542  K=16x ARI=0.0107 AMI=0.1402
+
+########## VDJdb : 10214 recepteurs, 23 donneurs ##########
+  [A] defaut triangulaire, par donneur
+      TCRdist                violation max 0.000023 ; triples violants 0.304 % en moyenne par donneur  (19 donneurs exacts, 1 echantillonnes)
+      echelle locale k=20    violation max 4.976129 ; triples violants 2.137 % en moyenne par donneur  (19 donneurs exacts, 1 echantillonnes)
+  [B] reparations et relecture
+      TCRdist                      gain macro +0.0000  K=1x ARI=0.0004 AMI=0.0033  K=2x ARI=0.0075 AMI=0.0433  K=4x ARI=0.0689 AMI=0.1469  K=8x ARI=0.1419 AMI=0.1925  K=16x ARI=0.1459 AMI=0.2060
+      echelle locale k=20          gain macro +0.1418  K=1x ARI=0.0690 AMI=0.2351  K=2x ARI=0.1205 AMI=0.2326  K=4x ARI=0.1314 AMI=0.2203  K=8x ARI=0.1152 AMI=0.2154  K=16x ARI=0.0777 AMI=0.2125
+      R_add constante +4.9761      gain macro +0.1418  K=1x ARI=0.0690 AMI=0.2351  K=2x ARI=0.1205 AMI=0.2326  K=4x ARI=0.1314 AMI=0.2203  K=8x ARI=0.1130 AMI=0.2150  K=16x ARI=0.0798 AMI=0.2130
+      R_clo fermeture metrique     gain macro +0.1344  K=1x ARI=0.0690 AMI=0.2351  K=2x ARI=0.1205 AMI=0.2327  K=4x ARI=0.1314 AMI=0.2203  K=8x ARI=0.1152 AMI=0.2154  K=16x ARI=0.0784 AMI=0.2129
+
+########## McPAS-TCR : 543 recepteurs, 12 donneurs ##########
+  [A] defaut triangulaire, par donneur
+      TCRdist                violation max 0.000015 ; triples violants 0.181 % en moyenne par donneur  (10 donneurs exacts, 0 echantillonnes)
+      echelle locale k=20    violation max 0.419140 ; triples violants 0.620 % en moyenne par donneur  (10 donneurs exacts, 0 echantillonnes)
+  [B] reparations et relecture
+      TCRdist                      gain macro +0.0000  K=1x ARI=0.1010 AMI=0.1199  K=2x ARI=0.0858 AMI=0.1717  K=4x ARI=0.1715 AMI=0.2472  K=8x ARI=0.2886 AMI=0.3181  K=16x ARI=0.2082 AMI=0.2723
+      echelle locale k=20          gain macro +0.4957  K=1x ARI=0.1928 AMI=0.3591  K=2x ARI=0.1943 AMI=0.3517  K=4x ARI=0.1796 AMI=0.3131  K=8x ARI=0.1011 AMI=0.2773  K=16x ARI=0.0572 AMI=0.2240
+      R_add constante +0.4191      gain macro +0.4957  K=1x ARI=0.1928 AMI=0.3591  K=2x ARI=0.1943 AMI=0.3517  K=4x ARI=0.1796 AMI=0.3131  K=8x ARI=0.1011 AMI=0.2773  K=16x ARI=0.0572 AMI=0.2240
+      R_clo fermeture metrique     gain macro +0.5057  K=1x ARI=0.1947 AMI=0.3610  K=2x ARI=0.1946 AMI=0.3523  K=4x ARI=0.1797 AMI=0.3131  K=8x ARI=0.1010 AMI=0.2773  K=16x ARI=0.0574 AMI=0.2242
+
+=== regle pre-enregistree : une reparation reduit la limitation 7 si elle atteint l'ARI de TCRdist au K ou TCRdist culmine, sur dextrameres ET VDJdb ===
+  dextrameres ITRAP: TCRdist culmine a K=4x, ARI=0.1793
+      echelle locale k=20          ARI=0.0367  en dessous
+      R_add constante +9.0917      ARI=0.0367  en dessous
+      R_clo fermeture metrique     ARI=0.0391  en dessous
+  VDJdb: TCRdist culmine a K=16x, ARI=0.1459
+      echelle locale k=20          ARI=0.0777  en dessous
+      R_add constante +4.9761      ARI=0.0798  en dessous
+      R_clo fermeture metrique     ARI=0.0784  en dessous

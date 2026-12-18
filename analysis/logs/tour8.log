@@ -1,0 +1,22 @@
+TOUT (= TCRdist)             P@1=0.4990 P@10=0.4701 gain@10=1.26 delta=+0.0000 [+0.0000;+0.0000]
+CDR3 seul, deux chaines      P@1=0.4729 P@10=0.4551 gain@10=1.22 delta=-0.0150 [-0.0186;-0.0117]
+germinal seul (CDR1+2+2.5)   P@1=0.4304 P@10=0.4372 gain@10=1.17 delta=-0.0330 [-0.0395;-0.0264]
+CDR3 alpha seul              P@1=0.4757 P@10=0.4707 gain@10=1.26 delta=+0.0006 [-0.0047;+0.0056]
+CDR3 beta seul               P@1=0.4394 P@10=0.3867 gain@10=1.04 delta=-0.0835 [-0.0900;-0.0769]
+germinal alpha seul          P@1=0.4163 P@10=0.3805 gain@10=1.02 delta=-0.0897 [-0.0971;-0.0824]
+germinal beta seul           P@1=0.3831 P@10=0.4147 gain@10=1.11 delta=-0.0554 [-0.0628;-0.0480]
+TOUT alpha seul              P@1=0.4794 P@10=0.4750 gain@10=1.28 delta=+0.0049 [-0.0000;+0.0093]
+TOUT beta seul               P@1=0.4516 P@10=0.4057 gain@10=1.09 delta=-0.0645 [-0.0711;-0.0581]
+
+recuperation par pMHC (TCRdist, regime strict, pMHC d'au moins 40 clonotypes) :
+                     n       p10  part_du_corpus
+pmhc                                            
+KLGGALQAK A0301   1050  0.936571          0.1835
+RAKFKQLL B0801    1170  0.658718          0.2045
+AVFDRKSDAK A1101   805  0.422981          0.1407
+GILGFVFTL A0201   1394  0.353085          0.2436
+IVTDFSVIK A1101    361  0.186150          0.0631
+RLRAEAQVK A0301     56  0.050000          0.0098
+ELAGIGILTV A0201   383  0.035770          0.0669
+GLCTLVAML A0201    138  0.034058          0.0241
+SLFNTVATLY A0201    41  0.002439          0.0072

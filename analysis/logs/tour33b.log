@@ -1,0 +1,13 @@
+fond externe : 15104 recepteurs apparies uniques, 14963 en cadre IMGT
+
+########## dextrameres ITRAP : 5722 recepteurs ##########
+  Spearman(log s_corpus, log s_fond) = +0.634 ; R2 de Pearson = 0.119
+  ecart-type  log s_corpus 0.4892 | log s_fond 0.1396 | log du RAPPORT 0.4600
+  variance du rapport rapportee a celle de log s_corpus : 0.884
+  Spearman(log rapport, log s_corpus) = +0.752 ; (log rapport, log s_fond) = +0.077
+
+########## VDJdb : 10214 recepteurs ##########
+  Spearman(log s_corpus, log s_fond) = +0.586 ; R2 de Pearson = 0.056
+  ecart-type  log s_corpus 0.4201 | log s_fond 0.1329 | log du RAPPORT 0.4095
+  variance du rapport rapportee a celle de log s_corpus : 0.950
+  Spearman(log rapport, log s_corpus) = +0.686 ; (log rapport, log s_fond) = -0.055

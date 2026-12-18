@@ -1,0 +1,131 @@
+fond externe : 15104 recepteurs apparies uniques, 14963 en cadre IMGT
+
+########## dextrameres ITRAP : 5722 recepteurs ##########
+  beta dedupliquee : 1151 recepteurs (20.1 %) portent une beta associee a plusieurs epitopes, retires ; 3851 betas uniques restantes
+  controle tour 34 : 3851 betas uniques, conforme
+    --- BETA dedupliquee / R1beta famille V beta differente : 9 blocs, TCRdist beta 1.2857 ---
+      C1 echelle locale k=20             1.3142  delta +0.0285  [-0.1044 ; +0.1615]  p 0.6670  <-- contient zero  (7/9)
+      C2 NICDM k=20                      1.3130  delta +0.0274  [-0.1260 ; +0.1908]  p 0.7505  <-- contient zero  (5/9)
+      C3 proximite mutuelle              1.4195  delta +0.1338  [-0.0568 ; +0.3847]  p 0.2260  <-- contient zero  (6/9)
+      C4 echelle globale                 1.3501  delta +0.0644  [-0.0253 ; +0.1973]  p 0.2410  <-- contient zero  (6/9)
+      C7 echelle du fond externe         1.3685  delta +0.0828  [-0.0446 ; +0.2389]  p 0.2465  <-- contient zero  (6/9)
+      C6 echelle locale k=5              1.3337  delta +0.0480  [-0.1080 ; +0.2247]  p 0.5720  <-- contient zero  (6/9)
+      C6 echelle locale k=50             1.3243  delta +0.0386  [-0.0962 ; +0.1754]  p 0.5760  <-- contient zero  (7/9)
+      C6 echelle locale k=100            1.3714  delta +0.0857  [-0.0639 ; +0.2646]  p 0.3020  <-- contient zero  (7/9)
+    --- BETA dedupliquee / R3beta toutes paires, meme donneur : 9 blocs, TCRdist beta 2.1276 ---
+      C1 echelle locale k=20             2.0915  delta -0.0361  [-0.1706 ; +0.0848]  p 0.6045  <-- contient zero  (4/9)
+      C2 NICDM k=20                      2.0704  delta -0.0573  [-0.2309 ; +0.0958]  p 0.5085  <-- contient zero  (5/9)
+      C3 proximite mutuelle              2.0792  delta -0.0484  [-0.1786 ; +0.0686]  p 0.4505  <-- contient zero  (4/9)
+      C4 echelle globale                 2.1511  delta +0.0235  [-0.0336 ; +0.0915]  p 0.4035  <-- contient zero  (6/9)
+      C7 echelle du fond externe         2.1548  delta +0.0271  [-0.0588 ; +0.1188]  p 0.4880  <-- contient zero  (6/9)
+      C6 echelle locale k=5              2.0432  delta -0.0844  [-0.3240 ; +0.1268]  p 0.4730  <-- contient zero  (5/9)
+      C6 echelle locale k=50             2.1057  delta -0.0220  [-0.1652 ; +0.1090]  p 0.7735  <-- contient zero  (6/9)
+      C6 echelle locale k=100            2.1059  delta -0.0217  [-0.1209 ; +0.0684]  p 0.6970  <-- contient zero  (5/9)
+    --- BETA brute / R1beta famille V beta differente : 9 blocs, TCRdist beta 1.5482 ---
+      C1 echelle locale k=20             1.6736  delta +0.1253  [-0.0371 ; +0.3183]  p 0.1360  <-- contient zero  (7/9)
+      C2 NICDM k=20                      1.6976  delta +0.1493  [-0.0620 ; +0.4339]  p 0.2100  <-- contient zero  (7/9)
+      C3 proximite mutuelle              1.8259  delta +0.2777  [+0.0183 ; +0.6555]  p 0.0315  <-- exclut zero par le haut  (7/9)
+      C4 echelle globale                 1.6688  delta +0.1206  [-0.0003 ; +0.3030]  p 0.0525  <-- contient zero  (7/9)
+      C7 echelle du fond externe         1.6508  delta +0.1026  [-0.0571 ; +0.2828]  p 0.2070  <-- contient zero  (7/9)
+      C6 echelle locale k=5              1.7447  delta +0.1965  [-0.0024 ; +0.4473]  p 0.0535  <-- contient zero  (8/9)
+      C6 echelle locale k=50             1.7056  delta +0.1574  [-0.0197 ; +0.3688]  p 0.0815  <-- contient zero  (7/9)
+      C6 echelle locale k=100            1.6907  delta +0.1425  [-0.0270 ; +0.3423]  p 0.1030  <-- contient zero  (7/9)
+    --- BETA brute / R3beta toutes paires, meme donneur : 9 blocs, TCRdist beta 2.8670 ---
+      C1 echelle locale k=20             2.8922  delta +0.0252  [-0.1046 ; +0.1972]  p 0.8300  <-- contient zero  (5/9)
+      C2 NICDM k=20                      2.9126  delta +0.0456  [-0.2450 ; +0.4043]  p 0.8485  <-- contient zero  (3/9)
+      C3 proximite mutuelle              2.8510  delta -0.0160  [-0.1457 ; +0.1039]  p 0.8085  <-- contient zero  (5/9)
+      C4 echelle globale                 2.8973  delta +0.0303  [-0.0290 ; +0.1063]  p 0.3545  <-- contient zero  (6/9)
+      C7 echelle du fond externe         2.8795  delta +0.0125  [-0.0800 ; +0.0903]  p 0.7130  <-- contient zero  (6/9)
+      C6 echelle locale k=5              2.8833  delta +0.0162  [-0.4125 ; +0.4760]  p 0.9725  <-- contient zero  (4/9)
+      C6 echelle locale k=50             2.8850  delta +0.0180  [-0.0856 ; +0.1284]  p 0.7585  <-- contient zero  (5/9)
+      C6 echelle locale k=100            2.8709  delta +0.0038  [-0.0967 ; +0.0924]  p 0.9330  <-- contient zero  (5/9)
+
+########## VDJdb : 10214 recepteurs ##########
+  beta dedupliquee : 363 recepteurs (3.6 %) portent une beta associee a plusieurs epitopes, retires ; 8994 betas uniques restantes
+  controle tour 34 : 8994 betas uniques, conforme
+    --- BETA dedupliquee / R1beta famille V beta differente : 40 blocs, TCRdist beta 1.5002 ---
+      C1 echelle locale k=20             1.4779  delta -0.0223  [-0.1709 ; +0.0926]  p 0.8200  <-- contient zero  (20/40)
+      C2 NICDM k=20                      1.4360  delta -0.0642  [-0.2770 ; +0.0876]  p 0.5330  <-- contient zero  (19/40)
+      C3 proximite mutuelle              1.5053  delta +0.0051  [-0.1246 ; +0.0956]  p 0.8330  <-- contient zero  (22/40)
+      C4 echelle globale                 1.5140  delta +0.0137  [-0.0193 ; +0.0453]  p 0.3905  <-- contient zero  (22/40)
+      C7 echelle du fond externe         1.5081  delta +0.0079  [-0.1251 ; +0.1124]  p 0.8170  <-- contient zero  (21/40)
+      C6 echelle locale k=5              1.4185  delta -0.0818  [-0.3217 ; +0.0896]  p 0.4650  <-- contient zero  (21/40)
+      C6 echelle locale k=50             1.5184  delta +0.0182  [-0.0819 ; +0.1040]  p 0.6495  <-- contient zero  (21/40)
+      C6 echelle locale k=100            1.5366  delta +0.0364  [-0.0605 ; +0.1204]  p 0.3980  <-- contient zero  (22/40)
+    --- BETA dedupliquee / R3beta toutes paires, meme donneur : 41 blocs, TCRdist beta 3.6705 ---
+      C1 echelle locale k=20             3.6307  delta -0.0398  [-0.1341 ; +0.0381]  p 0.3640  <-- contient zero  (20/41)
+      C2 NICDM k=20                      3.5520  delta -0.1184  [-0.2999 ; +0.0146]  p 0.0900  <-- contient zero  (21/41)
+      C3 proximite mutuelle              3.6399  delta -0.0306  [-0.1194 ; +0.0402]  p 0.4545  <-- contient zero  (20/41)
+      C4 echelle globale                 3.6773  delta +0.0068  [-0.0237 ; +0.0361]  p 0.6525  <-- contient zero  (21/41)
+      C7 echelle du fond externe         3.6673  delta -0.0032  [-0.0697 ; +0.0610]  p 0.9200  <-- contient zero  (19/41)
+      C6 echelle locale k=5              3.4975  delta -0.1730  [-0.4154 ; +0.0032]  p 0.0545  <-- contient zero  (20/41)
+      C6 echelle locale k=50             3.6546  delta -0.0159  [-0.0915 ; +0.0506]  p 0.6625  <-- contient zero  (20/41)
+      C6 echelle locale k=100            3.6713  delta +0.0008  [-0.0579 ; +0.0572]  p 0.9835  <-- contient zero  (20/41)
+    --- BETA brute / R1beta famille V beta differente : 41 blocs, TCRdist beta 1.5034 ---
+      C1 echelle locale k=20             1.4553  delta -0.0481  [-0.2602 ; +0.1048]  p 0.6495  <-- contient zero  (21/41)
+      C2 NICDM k=20                      1.4406  delta -0.0627  [-0.2850 ; +0.1012]  p 0.5405  <-- contient zero  (23/41)
+      C3 proximite mutuelle              1.5195  delta +0.0161  [-0.1186 ; +0.1148]  p 0.6925  <-- contient zero  (25/41)
+      C4 echelle globale                 1.5195  delta +0.0161  [-0.0105 ; +0.0446]  p 0.2540  <-- contient zero  (23/41)
+      C7 echelle du fond externe         1.5176  delta +0.0142  [-0.1448 ; +0.1326]  p 0.7685  <-- contient zero  (22/41)
+      C6 echelle locale k=5              1.4424  delta -0.0610  [-0.3002 ; +0.1265]  p 0.6045  <-- contient zero  (22/41)
+      C6 echelle locale k=50             1.5326  delta +0.0293  [-0.0551 ; +0.1168]  p 0.5015  <-- contient zero  (22/41)
+      C6 echelle locale k=100            1.5529  delta +0.0495  [-0.0283 ; +0.1364]  p 0.2210  <-- contient zero  (22/41)
+    --- BETA brute / R3beta toutes paires, meme donneur : 42 blocs, TCRdist beta 3.9722 ---
+      C1 echelle locale k=20             3.9518  delta -0.0204  [-0.0988 ; +0.0500]  p 0.5780  <-- contient zero  (20/42)
+      C2 NICDM k=20                      3.8818  delta -0.0904  [-0.2280 ; +0.0202]  p 0.1105  <-- contient zero  (21/42)
+      C3 proximite mutuelle              3.9667  delta -0.0055  [-0.0619 ; +0.0474]  p 0.8100  <-- contient zero  (20/42)
+      C4 echelle globale                 3.9836  delta +0.0114  [-0.0096 ; +0.0332]  p 0.2810  <-- contient zero  (20/42)
+      C7 echelle du fond externe         3.9962  delta +0.0240  [-0.0274 ; +0.0771]  p 0.3655  <-- contient zero  (20/42)
+      C6 echelle locale k=5              3.8281  delta -0.1441  [-0.3195 ; -0.0084]  p 0.0370  <-- entierement negatif  (19/42)
+      C6 echelle locale k=50             3.9878  delta +0.0156  [-0.0350 ; +0.0672]  p 0.5525  <-- contient zero  (23/42)
+      C6 echelle locale k=100            3.9897  delta +0.0175  [-0.0305 ; +0.0653]  p 0.4775  <-- contient zero  (20/42)
+
+########## McPAS-TCR : 543 recepteurs ##########
+  beta dedupliquee : 0 recepteurs (0.0 %) portent une beta associee a plusieurs epitopes, retires ; 480 betas uniques restantes
+  controle tour 34 : 480 betas uniques, conforme
+    --- BETA dedupliquee / R1beta famille V beta differente : 6 blocs, TCRdist beta 1.0448 ---
+      C1 echelle locale k=20             1.2277  delta +0.1829  [+0.0076 ; +0.3695]  p 0.0415  <-- exclut zero par le haut  (4/6)
+      C2 NICDM k=20                      1.1638  delta +0.1189  [-0.0691 ; +0.3175]  p 0.2100  <-- contient zero  (4/6)
+      C3 proximite mutuelle              1.1408  delta +0.0960  [-0.0640 ; +0.2574]  p 0.2290  <-- contient zero  (4/6)
+      C4 echelle globale                 1.0840  delta +0.0392  [-0.0553 ; +0.1471]  p 0.4545  <-- contient zero  (3/6)
+      C7 echelle du fond externe         1.1379  delta +0.0931  [-0.1465 ; +0.3747]  p 0.5125  <-- contient zero  (3/6)
+      C6 echelle locale k=5              1.2530  delta +0.2082  [+0.0251 ; +0.4238]  p 0.0250  <-- exclut zero par le haut  (5/6)
+      C6 echelle locale k=50             1.1822  delta +0.1373  [-0.0215 ; +0.3013]  p 0.0935  <-- contient zero  (4/6)
+      C6 echelle locale k=100            1.1361  delta +0.0913  [-0.0277 ; +0.2315]  p 0.1565  <-- contient zero  (5/6)
+    --- BETA dedupliquee / R3beta toutes paires, meme donneur : 6 blocs, TCRdist beta 2.7412 ---
+      C1 echelle locale k=20             2.8476  delta +0.1064  [-0.0680 ; +0.2856]  p 0.2395  <-- contient zero  (4/6)
+      C2 NICDM k=20                      2.7910  delta +0.0498  [-0.1953 ; +0.3111]  p 0.7275  <-- contient zero  (3/6)
+      C3 proximite mutuelle              2.7982  delta +0.0569  [-0.0933 ; +0.2165]  p 0.4640  <-- contient zero  (4/6)
+      C4 echelle globale                 2.7952  delta +0.0540  [-0.0533 ; +0.1754]  p 0.3305  <-- contient zero  (3/6)
+      C7 echelle du fond externe         2.8469  delta +0.1056  [-0.0878 ; +0.3065]  p 0.2940  <-- contient zero  (4/6)
+      C6 echelle locale k=5              2.7319  delta -0.0093  [-0.2798 ; +0.2449]  p 0.9420  <-- contient zero  (3/6)
+      C6 echelle locale k=50             2.8382  delta +0.0970  [-0.0232 ; +0.2159]  p 0.1175  <-- contient zero  (4/6)
+      C6 echelle locale k=100            2.8410  delta +0.0998  [-0.0231 ; +0.2346]  p 0.1195  <-- contient zero  (4/6)
+    --- BETA brute / R1beta famille V beta differente : 7 blocs, TCRdist beta 1.0679 ---
+      C1 echelle locale k=20             1.3290  delta +0.2611  [-0.0429 ; +0.5696]  p 0.0970  <-- contient zero  (5/7)
+      C2 NICDM k=20                      1.2169  delta +0.1490  [-0.1110 ; +0.4099]  p 0.2685  <-- contient zero  (4/7)
+      C3 proximite mutuelle              1.2183  delta +0.1504  [-0.0180 ; +0.3105]  p 0.0760  <-- contient zero  (5/7)
+      C4 echelle globale                 1.1196  delta +0.0518  [-0.0700 ; +0.1873]  p 0.4210  <-- contient zero  (4/7)
+      C7 echelle du fond externe         1.1212  delta +0.0533  [-0.3183 ; +0.4620]  p 0.7670  <-- contient zero  (4/7)
+      C6 echelle locale k=5              1.3586  delta +0.2907  [+0.0112 ; +0.6015]  p 0.0410  <-- exclut zero par le haut  (5/7)
+      C6 echelle locale k=50             1.2647  delta +0.1968  [-0.0680 ; +0.4365]  p 0.1355  <-- contient zero  (5/7)
+      C6 echelle locale k=100            1.1955  delta +0.1277  [-0.0764 ; +0.3261]  p 0.2045  <-- contient zero  (5/7)
+    --- BETA brute / R3beta toutes paires, meme donneur : 7 blocs, TCRdist beta 2.7019 ---
+      C1 echelle locale k=20             2.7675  delta +0.0656  [-0.1348 ; +0.2941]  p 0.5850  <-- contient zero  (3/7)
+      C2 NICDM k=20                      2.7380  delta +0.0361  [-0.2554 ; +0.3512]  p 0.8155  <-- contient zero  (3/7)
+      C3 proximite mutuelle              2.7844  delta +0.0825  [-0.0638 ; +0.2590]  p 0.3220  <-- contient zero  (3/7)
+      C4 echelle globale                 2.7553  delta +0.0535  [-0.0343 ; +0.1461]  p 0.2490  <-- contient zero  (3/7)
+      C7 echelle du fond externe         2.7747  delta +0.0728  [-0.1274 ; +0.3159]  p 0.5635  <-- contient zero  (4/7)
+      C6 echelle locale k=5              2.6497  delta -0.0522  [-0.3969 ; +0.2747]  p 0.7960  <-- contient zero  (3/7)
+      C6 echelle locale k=50             2.7670  delta +0.0652  [-0.1194 ; +0.2598]  p 0.5200  <-- contient zero  (4/7)
+      C6 echelle locale k=100            2.7758  delta +0.0739  [-0.0651 ; +0.2185]  p 0.3220  <-- contient zero  (3/7)
+
+=== regle pre-enregistree : une candidate fait tomber la limitation 4 seulement si elle passe sur dextrameres ET VDJdb, beta dedupliquee, R1beta ===
+  C1 echelle locale k=20       passe sur : aucun corpus
+  C2 NICDM k=20                passe sur : aucun corpus
+  C3 proximite mutuelle        passe sur : aucun corpus
+  C4 echelle globale           passe sur : aucun corpus
+  C6 echelle locale k=100      passe sur : aucun corpus
+  C6 echelle locale k=5        passe sur : aucun corpus
+  C6 echelle locale k=50       passe sur : aucun corpus
+  C7 echelle du fond externe   passe sur : aucun corpus

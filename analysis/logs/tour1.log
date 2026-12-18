@@ -1,0 +1,9 @@
+tcrdist3 : avertissement db_file attendu, sans consequence
+5722 clonotypes, 43 pMHC, 4 donneurs
+paires a germline partagee : 137,094 sur 32,735,562
+emplacements retenus : alpha 44, beta 42
+Spearman(cadre IMGT AA, TCRdist reel) = 0.932
+TCRdist (tcrdist3)       | ouvert              | n= 5722 base=0.4269 P@1=0.7380 P@10=0.7080 gain@10=1.66
+TCRdist (tcrdist3)       | germline controlee  | n=  844 base=0.8633 P@1=0.9111 P@10=0.9056 gain@10=1.05
+cadre IMGT / BLOSUM62    | ouvert              | n= 5722 base=0.4269 P@1=0.7387 P@10=0.7087 gain@10=1.66
+cadre IMGT / BLOSUM62    | germline controlee  | n=  844 base=0.8633 P@1=0.9206 P@10=0.9071 gain@10=1.05

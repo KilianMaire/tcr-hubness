@@ -1,0 +1,32 @@
+
+########## dextrameres ITRAP : 5722 clonotypes ##########
+  qui sont les hubs ? correlation de Spearman entre N_10 et :
+    longueur CDR3 alpha            rho = -0.1628
+    longueur CDR3 beta             rho = -0.3285
+    longueur totale                rho = -0.3545
+    distance moyenne aux autres    rho = -0.5706
+    frequence du gene V alpha      rho = +0.2211
+    frequence du gene V beta       rho = +0.2850
+  centile 99 des hubs (n=64) : CDR3 a+b median 26.5 | centile 1 (n=178) : 31.0 | ensemble : 28.0
+  hors famille stricte (10 blocs, 5722 requetes) : 1.3720 -> 1.6178  delta +0.2457 [+0.1412;+0.3677]  <-- IC exclut zero
+  hors famille + LONGUEUR APPARIEE (10 blocs, 5589 requetes) : 1.3458 -> 1.4568  delta +0.1110 [+0.0241;+0.2142]  <-- IC exclut zero
+  une normalisation naive par la longueur reproduit-elle le gain ?
+    TCRdist                  gain 1.3720  asymetrie N_10 +1.2573  jamais tires 178
+    divise par la longueur   gain 1.4534  asymetrie N_10 +1.1688  jamais tires 132
+    echelle locale           gain 1.6178  asymetrie N_10 +0.2472  jamais tires 13
+
+########## VDJdb : 10214 clonotypes ##########
+  qui sont les hubs ? correlation de Spearman entre N_10 et :
+    longueur CDR3 alpha            rho = -0.1817
+    longueur CDR3 beta             rho = -0.2993
+    longueur totale                rho = -0.3318
+    distance moyenne aux autres    rho = -0.5226
+    frequence du gene V alpha      rho = +0.1667
+    frequence du gene V beta       rho = +0.1242
+  centile 99 des hubs (n=119) : CDR3 a+b median 26.0 | centile 1 (n=343) : 31.0 | ensemble : 28.0
+  hors famille stricte (48 blocs, 10188 requetes) : 1.4305 -> 1.5516  delta +0.1211 [+0.0734;+0.1970]  <-- IC exclut zero
+  hors famille + LONGUEUR APPARIEE (44 blocs, 9446 requetes) : 1.3666 -> 1.4250  delta +0.0584 [+0.0079;+0.1129]  <-- IC exclut zero
+  une normalisation naive par la longueur reproduit-elle le gain ?
+    TCRdist                  gain 1.4305  asymetrie N_10 +1.3250  jamais tires 343
+    divise par la longueur   gain 1.4890  asymetrie N_10 +1.2477  jamais tires 220
+    echelle locale           gain 1.5516  asymetrie N_10 +0.3090  jamais tires 22

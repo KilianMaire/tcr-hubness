@@ -1,0 +1,26 @@
+# Corpora are redistributions we did not produce. See data/PROVENANCE.md.
+corpus*.csv
+analysis/tables/tour39_corpus_immrep25.csv
+domaines*.fasta
+domaines*.fasta.gz
+pred_3di*.csv
+*.npy
+# except the bootstrap draws and occurrence counts the figures are built from: they are
+# aggregates, they carry no sequence, they weigh about a megabyte, and without them a clean
+# checkout cannot redraw a figure without rerunning half a day of tours
+!analysis/draws/*.npy
+__pycache__/
+.venv/
+.DS_Store
+
+# the docx is a build product; the .md and the figure scripts are the source
+
+# tableau du banc IMMREP22, telecharge a la demande (voir scripts/recupere_classement_immrep.py)
+analysis/tables/immrep22_published_board.csv
+
+# artefacts Word laisses par une ouverture du .docx
+~$*
+*/Backup of *
+
+# notes internes, jamais publiees
+NOTES_INTERNES.md

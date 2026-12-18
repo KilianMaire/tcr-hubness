@@ -1,0 +1,39 @@
+  TCRdist / s1 fait
+  TCRdist / s2 fait
+  TCRdist / s4 fait
+  contacts / s1 fait
+  contacts / s2 fait
+  contacts / s4 fait
+
+moyenne ponderee par la taille du donneur, triee par ARI :
+distance                    algo   K    ARI    AMI
+contacts              lien moyen  4x 0.2023 0.1942
+ TCRdist              lien moyen  4x 0.1810 0.2008
+contacts              lien moyen  2x 0.1267 0.1152
+ TCRdist              lien moyen  2x 0.1117 0.1340
+contacts          kNN mutuel k=5 616 0.0775 0.1271
+ TCRdist spectral echelle locale  1x 0.0694 0.1681
+contacts          kNN mutuel k=5 152 0.0612 0.0290
+ TCRdist          kNN mutuel k=5 158 0.0510 0.0329
+ TCRdist          kNN mutuel k=5 603 0.0503 0.1206
+ TCRdist spectral echelle locale  2x 0.0460 0.1584
+contacts spectral echelle locale  1x 0.0428 0.1426
+ TCRdist          kNN mutuel k=5 469 0.0387 0.0926
+ TCRdist         kNN mutuel k=15  18 0.0378 0.0424
+contacts         kNN mutuel k=15  29 0.0331 0.0286
+contacts          kNN mutuel k=5 462 0.0252 0.0816
+contacts spectral echelle locale  2x 0.0226 0.1335
+ TCRdist         kNN mutuel k=15 127 0.0225 0.0725
+ TCRdist spectral echelle locale  4x 0.0207 0.1261
+ TCRdist         kNN mutuel k=30   5 0.0180 0.0114
+ TCRdist         kNN mutuel k=15  88 0.0115 0.0558
+contacts              lien moyen  1x 0.0105 0.0220
+contacts         kNN mutuel k=15  86 0.0100 0.0495
+contacts         kNN mutuel k=15 128 0.0092 0.0302
+contacts         kNN mutuel k=30  10 0.0078 0.0042
+contacts spectral echelle locale  4x 0.0073 0.1245
+ TCRdist              lien moyen  1x 0.0065 0.0328
+ TCRdist         kNN mutuel k=30  35 0.0043 0.0317
+contacts         kNN mutuel k=30  43 0.0041 0.0207
+contacts         kNN mutuel k=30  31 0.0019 0.0252
+ TCRdist         kNN mutuel k=30  26 0.0008 0.0245

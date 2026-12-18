@@ -1,0 +1,27 @@
+
+########## dextrameres ITRAP : 5722 recepteurs, 10 blocs ##########
+  log sigma explique par Pgen et longueur : R2 = 0.140 ; Spearman(sigma, -log Pgen) = +0.564, (sigma, longueur) = +0.403
+  TCRdist                            1.3720
+  sigma                              1.6178  delta +0.2457 [-0.1274 ; +0.6974]   <-- contient zero
+  Pgen seul                          1.0099  delta -0.3621 [-0.7729 ; +0.0144]   <-- contient zero
+  longueur seule                     1.4534  delta +0.0814 [+0.0231 ; +0.1660]
+  sigma ajustee par Pgen+longueur    1.0448  delta -0.3272 [-0.7173 ; -0.0040]   <-- IC entierement negatif
+  sigma RESIDUELLE                   1.6883  delta +0.3163 [-0.1452 ; +0.8780]   <-- contient zero
+
+########## VDJdb : 10214 recepteurs, 48 blocs ##########
+  log sigma explique par Pgen et longueur : R2 = 0.030 ; Spearman(sigma, -log Pgen) = +0.358, (sigma, longueur) = +0.374
+  TCRdist                            1.4305
+  sigma                              1.5516  delta +0.1211 [+0.0054 ; +0.2595]
+  Pgen seul                          1.2346  delta -0.1959 [-0.4867 ; +0.1121]   <-- contient zero
+  longueur seule                     1.4890  delta +0.0585 [+0.0041 ; +0.1291]
+  sigma ajustee par Pgen+longueur    1.5007  delta +0.0702 [-0.0104 ; +0.1653]   <-- contient zero
+  sigma RESIDUELLE                   1.4958  delta +0.0653 [-0.0440 ; +0.1923]   <-- contient zero
+
+########## IMMREP22, meme question, protocole inductif ##########
+  17 epitopes
+  brut                               AUC 0.8091  delta +0.0000  ameliore  0/17  p = 1
+  sigma                              AUC 0.8394  delta +0.0303  ameliore 14/17  p = 0.002579
+  Pgen seul                          AUC 0.8089  delta -0.0002  ameliore  9/17  p = 1
+  longueur seule                     AUC 0.8266  delta +0.0175  ameliore 12/17  p = 0.006653
+  sigma ajustee par Pgen+longueur    AUC 0.8213  delta +0.0122  ameliore 12/17  p = 0.07968
+  sigma RESIDUELLE                   AUC 0.8211  delta +0.0120  ameliore 10/17  p = 0.07141

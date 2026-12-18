@@ -1,0 +1,57 @@
+
+########## dextrameres ITRAP : 5722 recepteurs ##########
+  --- R1 hors famille V stricte : 9 blocs retenus, 1 ecartes par la regle, TCRdist 1.4131 ---
+      C1 echelle locale k=20   1.6865  delta +0.2734  [-0.1469 ; +0.7750]  p_holm 0.4630  (6/9)  <-- contient zero
+      C2 NICDM k=20            1.6896  delta +0.2765  [-0.1485 ; +0.7664]  p_holm 0.4630  (6/9)  <-- contient zero
+      C3 proximite mutuelle    1.6519  delta +0.2388  [-0.0501 ; +0.5749]  p_holm 0.3360  (7/9)  <-- contient zero
+      C4 echelle globale       1.6182  delta +0.2051  [+0.0522 ; +0.4125]  p_holm 0.0010  (8/9)  <-- IC exclut zero par le haut
+  --- R2 gene V different : 9 blocs retenus, 1 ecartes par la regle, TCRdist 1.6257 ---
+      C1 echelle locale k=20   1.8737  delta +0.2480  [-0.2024 ; +0.7356]  p_holm 0.6150  (6/9)  <-- contient zero
+      C2 NICDM k=20            1.8319  delta +0.2062  [-0.2422 ; +0.7205]  p_holm 0.6150  (6/9)  <-- contient zero
+      C3 proximite mutuelle    1.8424  delta +0.2166  [-0.0951 ; +0.5526]  p_holm 0.5505  (7/9)  <-- contient zero
+      C4 echelle globale       1.7716  delta +0.1459  [+0.0182 ; +0.3141]  p_holm 0.0780  (8/9)  <-- IC exclut zero par le haut
+  --- R3 toutes paires, meme donneur : 9 blocs retenus, 1 ecartes par la regle, TCRdist 4.7389 ---
+      C1 echelle locale k=20   4.7490  delta +0.0101  [-0.2596 ; +0.3096]  p_holm 1.0000  (4/9)  <-- contient zero
+      C2 NICDM k=20            4.6674  delta -0.0715  [-0.3229 ; +0.1673]  p_holm 1.0000  (3/9)  <-- contient zero
+      C3 proximite mutuelle    4.7852  delta +0.0463  [-0.2100 ; +0.3299]  p_holm 1.0000  (5/9)  <-- contient zero
+      C4 echelle globale       4.7682  delta +0.0293  [-0.1039 ; +0.1606]  p_holm 1.0000  (5/9)  <-- contient zero
+
+########## VDJdb : 10214 recepteurs ##########
+  --- R1 hors famille V stricte : 41 blocs retenus, 7 ecartes par la regle, TCRdist 1.5284 ---
+      C1 echelle locale k=20   1.6702  delta +0.1418  [+0.0079 ; +0.3016]  p_holm 0.0810  (26/41)  <-- IC exclut zero par le haut
+      C2 NICDM k=20            1.6081  delta +0.0797  [-0.0956 ; +0.2610]  p_holm 0.3230  (24/41)  <-- contient zero
+      C3 proximite mutuelle    1.6669  delta +0.1385  [+0.0363 ; +0.2653]  p_holm 0.0340  (24/41)  <-- IC exclut zero par le haut
+      C4 echelle globale       1.6088  delta +0.0804  [+0.0076 ; +0.1673]  p_holm 0.0810  (23/41)  <-- IC exclut zero par le haut
+  --- R2 gene V different : 41 blocs retenus, 7 ecartes par la regle, TCRdist 2.6366 ---
+      C1 echelle locale k=20   2.4738  delta -0.1628  [-0.7224 ; +0.1909]  p_holm 0.7630  (22/41)  <-- contient zero
+      C2 NICDM k=20            2.4284  delta -0.2081  [-0.7557 ; +0.1563]  p_holm 0.7630  (20/41)  <-- contient zero
+      C3 proximite mutuelle    2.8294  delta +0.1928  [-0.0362 ; +0.5616]  p_holm 0.3630  (25/41)  <-- contient zero
+      C4 echelle globale       2.8074  delta +0.1708  [-0.0006 ; +0.4738]  p_holm 0.2040  (23/41)  <-- contient zero
+  --- R3 toutes paires, meme donneur : 42 blocs retenus, 6 ecartes par la regle, TCRdist 5.0022 ---
+      C1 echelle locale k=20   4.9444  delta -0.0579  [-0.2228 ; +0.0743]  p_holm 0.8540  (18/42)  <-- contient zero
+      C2 NICDM k=20            4.8504  delta -0.1518  [-0.3655 ; +0.0140]  p_holm 0.2415  (17/42)  <-- contient zero
+      C3 proximite mutuelle    5.0055  delta +0.0032  [-0.1047 ; +0.0947]  p_holm 0.9565  (18/42)  <-- contient zero
+      C4 echelle globale       5.0357  delta +0.0334  [+0.0050 ; +0.0623]  p_holm 0.0860  (26/42)  <-- IC exclut zero par le haut
+
+########## McPAS-TCR : 543 recepteurs ##########
+  --- R1 hors famille V stricte : 7 blocs retenus, 0 ecartes par la regle, TCRdist 1.0253 ---
+      C1 echelle locale k=20   1.5211  delta +0.4957  [+0.1068 ; +0.9634]  p_holm 0.0340  (6/7)  <-- IC exclut zero par le haut
+      C2 NICDM k=20            1.5627  delta +0.5374  [+0.0577 ; +1.1934]  p_holm 0.0675  (5/7)  <-- IC exclut zero par le haut
+      C3 proximite mutuelle    1.2440  delta +0.2187  [+0.0158 ; +0.4904]  p_holm 0.0675  (6/7)  <-- IC exclut zero par le haut
+      C4 echelle globale       1.1547  delta +0.1294  [-0.0048 ; +0.2814]  p_holm 0.0675  (6/7)  <-- contient zero
+  --- R2 gene V different : 7 blocs retenus, 0 ecartes par la regle, TCRdist 1.1786 ---
+      C1 echelle locale k=20   1.5967  delta +0.4181  [-0.0023 ; +0.9222]  p_holm 0.2040  (5/7)  <-- contient zero
+      C2 NICDM k=20            1.6104  delta +0.4318  [-0.1277 ; +1.1173]  p_holm 0.2445  (5/7)  <-- contient zero
+      C3 proximite mutuelle    1.3531  delta +0.1746  [-0.0187 ; +0.3979]  p_holm 0.2445  (5/7)  <-- contient zero
+      C4 echelle globale       1.2895  delta +0.1109  [-0.0229 ; +0.2577]  p_holm 0.2445  (5/7)  <-- contient zero
+  --- R3 toutes paires, meme donneur : 7 blocs retenus, 0 ecartes par la regle, TCRdist 2.9595 ---
+      C1 echelle locale k=20   3.0169  delta +0.0574  [-0.1895 ; +0.3453]  p_holm 1.0000  (3/7)  <-- contient zero
+      C2 NICDM k=20            2.9772  delta +0.0177  [-0.3414 ; +0.4205]  p_holm 1.0000  (3/7)  <-- contient zero
+      C3 proximite mutuelle    3.0013  delta +0.0418  [-0.1557 ; +0.2668]  p_holm 1.0000  (3/7)  <-- contient zero
+      C4 echelle globale       2.9935  delta +0.0340  [-0.0495 ; +0.1255]  p_holm 1.0000  (4/7)  <-- contient zero
+
+=== verdict selon la regle pre-enregistree : 9 cellules sur 9, IC excluant zero par le haut ET p_holm < 0,05 ===
+  C1 echelle locale k=20   1/9 cellules ; dont R3 : 0/3
+  C2 NICDM k=20            0/9 cellules ; dont R3 : 0/3
+  C3 proximite mutuelle    1/9 cellules ; dont R3 : 0/3
+  C4 echelle globale       1/9 cellules ; dont R3 : 0/3

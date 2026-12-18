@@ -1,0 +1,29 @@
+  ATDALMTGF    n_test= 155 pos= 104  brut 0.8974 | locale 0.9407 | glob_corr 0.9296 | glob_bug 0.5000
+  CINGVCWTV    n_test= 273 pos= 183  brut 0.7885 | locale 0.8519 | glob_corr 0.8210 | glob_bug 0.5000
+  GILGFVFTL    n_test= 810 pos= 544  brut 0.9116 | locale 0.9239 | glob_corr 0.9215 | glob_bug 0.5000
+  GLCTLVAML    n_test= 220 pos= 146  brut 0.9809 | locale 0.9696 | glob_corr 0.9860 | glob_bug 0.5000
+  GPRLGVRAT    n_test=  62 pos=  40  brut 0.8182 | locale 0.8342 | glob_corr 0.8235 | glob_bug 0.5000
+  HPVTKYIM     n_test=  71 pos=  48  brut 0.8016 | locale 0.8376 | glob_corr 0.8277 | glob_bug 0.5000
+  KSKRTPMGF    n_test= 129 pos=  85  brut 0.9246 | locale 0.9681 | glob_corr 0.9584 | glob_bug 0.5000
+  LLWNGPMAV    n_test= 282 pos= 188  brut 0.8891 | locale 0.8551 | glob_corr 0.8783 | glob_bug 0.5000
+  LTDEMIAQY    n_test= 148 pos= 100  brut 0.7247 | locale 0.7515 | glob_corr 0.7119 | glob_bug 0.5000
+  NLVPMVATV    n_test= 407 pos= 274  brut 0.6354 | locale 0.7376 | glob_corr 0.6595 | glob_bug 0.5000
+  NQKLIANQF    n_test=  86 pos=  56  brut 0.4479 | locale 0.5136 | glob_corr 0.4667 | glob_bug 0.5000
+  NYNYLYRLF    n_test=  67 pos=  44  brut 0.9455 | locale 0.9227 | glob_corr 0.9394 | glob_bug 0.5000
+  RAQAPPPSW    n_test=  54 pos=  36  brut 0.8617 | locale 0.9037 | glob_corr 0.8790 | glob_bug 0.5000
+  SPRWYFYYL    n_test= 140 pos=  92  brut 0.7586 | locale 0.8208 | glob_corr 0.7798 | glob_bug 0.5000
+  TPRVTGGGAM   n_test=  69 pos=  45  brut 0.8670 | locale 0.9006 | glob_corr 0.8684 | glob_bug 0.5000
+  TTDPSFLGRY   n_test= 290 pos= 193  brut 0.7360 | locale 0.7659 | glob_corr 0.7411 | glob_bug 0.5000
+  YLQPRTFLL    n_test= 398 pos= 267  brut 0.7660 | locale 0.7728 | glob_corr 0.7733 | glob_bug 0.5000
+
+=== IMMREP22, 17 epitopes, plus proche positif ===
+  AUC moyenne 1 brut                     : 0.8091
+  AUC moyenne 2 echelle locale k=20      : 0.8394
+  AUC moyenne 3 globale CORRIGEE         : 0.8215
+  AUC moyenne 4 globale FAUTIVE          : 0.5000
+  delta 3-2 moyen -0.0180 ; 3 > 2 sur 4/17
+  delta 3-1 moyen +0.0124 ; delta 2-1 moyen +0.0303
+  temoin fautif : g fini partout sur 0/17 epitopes ; matrice identiquement nulle sur 17/17
+  Wilcoxon apparie 1 vs 2 : p = 0.002579
+  Wilcoxon apparie 2 vs 3 : p = 0.01286
+  Wilcoxon apparie 1 vs 3 : p = 0.007904

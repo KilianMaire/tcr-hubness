@@ -1,0 +1,8 @@
+dextrameres ITRAP        seuil 40  10 blocs  1.3720 -> 1.6178  delta +0.2457
+                           requetes seules [+0.1441 ; +0.3630]   hierarchique [-0.1274 ; +0.6974]   <-- l'IC hierarchique CONTIENT zero
+VDJdb                    seuil 40  48 blocs  1.4305 -> 1.5516  delta +0.1211
+                           requetes seules [+0.0753 ; +0.1963]   hierarchique [+0.0054 ; +0.2595]
+McPAS-TCR                seuil 30  7 blocs  1.0253 -> 1.5211  delta +0.4957
+                           requetes seules [+0.3614 ; +0.6709]   hierarchique [+0.1068 ; +0.9634]
+McPAS-TCR, seuil 40      seuil 40  5 blocs  0.9783 -> 1.3675  delta +0.3892
+                           requetes seules [+0.2350 ; +0.6107]   hierarchique [-0.0714 ; +1.0076]   <-- l'IC hierarchique CONTIENT zero

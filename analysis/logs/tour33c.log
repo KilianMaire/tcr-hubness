@@ -1,0 +1,43 @@
+fond externe : 15104 recepteurs apparies uniques, 14963 en cadre IMGT
+
+########## dextrameres ITRAP : 5722 recepteurs ##########
+  log s_corpus = -0.950 +1.211 * log s_fond   (b force a 1 dans le tour 33)
+      TCRdist                                      1.4131
+      s du corpus                                  1.6865  delta +0.2734  [-0.1469 ; +0.7750]   <-- contient zero
+      s du fond                                    1.5717  delta +0.1586  [+0.0413 ; +0.3088]
+      COMMUN (part ajustee par le fond)            1.6121  delta +0.1990  [+0.0687 ; +0.3925]
+      PROPRE au corpus (residu, b ajuste)          1.0884  delta -0.3247  [-0.6126 ; -0.0353]   <-- IC entierement negatif
+
+########## VDJdb : 10214 recepteurs ##########
+  log s_corpus = +0.809 +0.750 * log s_fond   (b force a 1 dans le tour 33)
+      TCRdist                                      1.5284
+      s du corpus                                  1.6702  delta +0.1418  [+0.0079 ; +0.3016]
+      s du fond                                    1.6666  delta +0.1382  [+0.0149 ; +0.2736]
+      COMMUN (part ajustee par le fond)            1.6503  delta +0.1219  [+0.0222 ; +0.2324]
+      PROPRE au corpus (residu, b ajuste)          1.5843  delta +0.0559  [-0.0796 ; +0.2147]   <-- contient zero
+
+########## IMMREP22, inductif : regression ajustee sur l'ENTRAINEMENT seul ##########
+  ATDALMTGF    brut 0.8974  b=+0.628  s du corpus:0.9407  s du fond:0.9314  COMMUN:0.9243  PROPRE au corpus:0.9091
+  CINGVCWTV    brut 0.7885  b=+0.602  s du corpus:0.8519  s du fond:0.8700  COMMUN:0.8417  PROPRE au corpus:0.7914
+  GILGFVFTL    brut 0.9116  b=+1.056  s du corpus:0.9239  s du fond:0.9291  COMMUN:0.9298  PROPRE au corpus:0.8884
+  GLCTLVAML    brut 0.9809  b=+0.627  s du corpus:0.9696  s du fond:0.9849  COMMUN:0.9861  PROPRE au corpus:0.9640
+  GPRLGVRAT    brut 0.8182  b=+0.316  s du corpus:0.8342  s du fond:0.8806  COMMUN:0.8414  PROPRE au corpus:0.8075
+  HPVTKYIM     brut 0.8016  b=+0.316  s du corpus:0.8376  s du fond:0.8644  COMMUN:0.8220  PROPRE au corpus:0.8136
+  KSKRTPMGF    brut 0.9246  b=+0.432  s du corpus:0.9681  s du fond:0.9686  COMMUN:0.9550  PROPRE au corpus:0.9494
+  LLWNGPMAV    brut 0.8891  b=+0.835  s du corpus:0.8551  s du fond:0.8834  COMMUN:0.8853  PROPRE au corpus:0.8536
+  LTDEMIAQY    brut 0.7247  b=+0.469  s du corpus:0.7515  s du fond:0.7265  COMMUN:0.7210  PROPRE au corpus:0.7483
+  NLVPMVATV    brut 0.6354  b=+0.797  s du corpus:0.7376  s du fond:0.6917  COMMUN:0.6835  PROPRE au corpus:0.6816
+  NQKLIANQF    brut 0.4479  b=+0.421  s du corpus:0.5136  s du fond:0.5239  COMMUN:0.4977  PROPRE au corpus:0.4854
+  NYNYLYRLF    brut 0.9455  b=+0.279  s du corpus:0.9227  s du fond:0.9515  COMMUN:0.9439  PROPRE au corpus:0.9258
+  RAQAPPPSW    brut 0.8617  b=+0.311  s du corpus:0.9037  s du fond:0.9185  COMMUN:0.8765  PROPRE au corpus:0.8815
+  SPRWYFYYL    brut 0.7586  b=+0.475  s du corpus:0.8208  s du fond:0.8132  COMMUN:0.7938  PROPRE au corpus:0.7938
+  TPRVTGGGAM   brut 0.8670  b=+0.252  s du corpus:0.9006  s du fond:0.9050  COMMUN:0.8845  PROPRE au corpus:0.8816
+  TTDPSFLGRY   brut 0.7360  b=+0.684  s du corpus:0.7659  s du fond:0.7532  COMMUN:0.7505  PROPRE au corpus:0.7556
+  YLQPRTFLL    brut 0.7660  b=+0.948  s du corpus:0.7728  s du fond:0.7816  COMMUN:0.7815  PROPRE au corpus:0.7215
+
+  17 epitopes ; b median +0.475
+  brut                                         AUC 0.8091
+  s du corpus                                  AUC 0.8394  delta +0.0303  ameliore 14/17  p = 0.002579
+  s du fond                                    AUC 0.8457  delta +0.0366  ameliore 16/17  p = 7.629e-05
+  COMMUN                                       AUC 0.8305  delta +0.0214  ameliore 14/17  p = 0.0002136
+  PROPRE au corpus                             AUC 0.8148  delta +0.0057  ameliore 11/17  p = 0.3529

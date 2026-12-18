@@ -1,0 +1,108 @@
+fond externe : 15104 recepteurs apparies uniques, 14963 en cadre IMGT
+rayon du fond : R = 43.4615 (mediane du 20-ieme voisin sur 1500 recepteurs tires du fond de 14963)
+
+########## dextrameres ITRAP : 5722 recepteurs ; fond 14959 (4 retires pour recouvrement) ##########
+
+  --- rayon 0.8 R = 34.7692 : n_obs median 3, n_fond median 2, attendu median 0.8, enrichissement median 1.98 ---
+      Spearman(log sigma corpus, log enrichissement) = -0.738 ; (log sigma corpus, log densite de fond) = -0.569
+      TCRdist                                  1.4131
+      1 sigma du corpus                        1.6865  delta +0.2734  [-0.1469 ; +0.7750]   <-- contient zero
+      2 sigma du fond externe                  1.5717  delta +0.1586  [+0.0413 ; +0.3088]
+      3 densite du CORPUS (comptage)           1.7566  delta +0.3435  [-0.2571 ; +1.1768]   <-- contient zero
+      4 densite du FOND (comptage)             1.6018  delta +0.1887  [-0.1271 ; +0.5566]   <-- contient zero
+      5 enrichissement TCRNET (sens direct)    0.8599  delta -0.5532  [-1.1160 ; +0.0145]   <-- contient zero
+      6 enrichissement TCRNET (sens inverse)   1.2242  delta -0.1889  [-1.2092 ; +1.1280]   <-- contient zero
+      7 rapport des rayons corpus/fond         1.2599  delta -0.1532  [-0.4223 ; +0.1192]   <-- contient zero
+      8 rapport des rayons fond/corpus         0.8907  delta -0.5224  [-1.2473 ; +0.4020]   <-- contient zero
+
+  --- rayon 1.0 R = 43.4615 : n_obs median 20, n_fond median 21, attendu median 8.0, enrichissement median 1.89 ---
+      Spearman(log sigma corpus, log enrichissement) = -0.731 ; (log sigma corpus, log densite de fond) = -0.631
+      TCRdist                                  1.4131
+      1 sigma du corpus                        1.6865  delta +0.2734  [-0.1469 ; +0.7750]   <-- contient zero
+      2 sigma du fond externe                  1.5717  delta +0.1586  [+0.0413 ; +0.3088]
+      3 densite du CORPUS (comptage)           2.1329  delta +0.7198  [-0.3933 ; +2.1617]   <-- contient zero
+      4 densite du FOND (comptage)             1.7741  delta +0.3610  [-0.2478 ; +1.2756]   <-- contient zero
+      5 enrichissement TCRNET (sens direct)    1.6579  delta +0.2448  [-0.8397 ; +1.5273]   <-- contient zero
+      6 enrichissement TCRNET (sens inverse)   1.1163  delta -0.2968  [-1.0772 ; +0.6706]   <-- contient zero
+      7 rapport des rayons corpus/fond         1.2599  delta -0.1532  [-0.4223 ; +0.1192]   <-- contient zero
+      8 rapport des rayons fond/corpus         0.8907  delta -0.5224  [-1.2473 ; +0.4020]   <-- contient zero
+
+  --- rayon 1.2 R = 52.1538 : n_obs median 111, n_fond median 181, attendu median 69.2, enrichissement median 1.46 ---
+      Spearman(log sigma corpus, log enrichissement) = -0.688 ; (log sigma corpus, log densite de fond) = -0.620
+      TCRdist                                  1.4131
+      1 sigma du corpus                        1.6865  delta +0.2734  [-0.1469 ; +0.7750]   <-- contient zero
+      2 sigma du fond externe                  1.5717  delta +0.1586  [+0.0413 ; +0.3088]
+      3 densite du CORPUS (comptage)           0.9074  delta -0.5057  [-0.8980 ; -0.0729]   <-- IC entierement negatif
+      4 densite du FOND (comptage)             1.9859  delta +0.5728  [-0.6593 ; +2.5663]   <-- contient zero
+      5 enrichissement TCRNET (sens direct)    0.7817  delta -0.6314  [-1.0888 ; -0.1989]   <-- IC entierement negatif
+      6 enrichissement TCRNET (sens inverse)   1.0301  delta -0.3830  [-1.1659 ; +0.5475]   <-- contient zero
+      7 rapport des rayons corpus/fond         1.2599  delta -0.1532  [-0.4223 ; +0.1192]   <-- contient zero
+      8 rapport des rayons fond/corpus         0.8907  delta -0.5224  [-1.2473 ; +0.4020]   <-- contient zero
+
+########## VDJdb : 10214 recepteurs ; fond 14954 (9 retires pour recouvrement) ##########
+
+  --- rayon 0.8 R = 34.7692 : n_obs median 2, n_fond median 1, attendu median 0.7, enrichissement median 1.64 ---
+      Spearman(log sigma corpus, log enrichissement) = -0.617 ; (log sigma corpus, log densite de fond) = -0.545
+      TCRdist                                  1.5284
+      1 sigma du corpus                        1.6702  delta +0.1418  [+0.0079 ; +0.3016]
+      2 sigma du fond externe                  1.6666  delta +0.1382  [+0.0149 ; +0.2736]
+      3 densite du CORPUS (comptage)           1.3883  delta -0.1401  [-0.4236 ; +0.1356]   <-- contient zero
+      4 densite du FOND (comptage)             1.4104  delta -0.1180  [-0.3246 ; +0.0962]   <-- contient zero
+      5 enrichissement TCRNET (sens direct)    1.1048  delta -0.4236  [-0.7270 ; -0.1173]   <-- IC entierement negatif
+      6 enrichissement TCRNET (sens inverse)   0.7503  delta -0.7781  [-1.2089 ; -0.3519]   <-- IC entierement negatif
+      7 rapport des rayons corpus/fond         1.5360  delta +0.0076  [-0.1464 ; +0.1802]   <-- contient zero
+      8 rapport des rayons fond/corpus         0.7917  delta -0.7366  [-1.1216 ; -0.3706]   <-- IC entierement negatif
+
+  --- rayon 1.0 R = 43.4615 : n_obs median 19, n_fond median 15, attendu median 10.2, enrichissement median 1.48 ---
+      Spearman(log sigma corpus, log enrichissement) = -0.603 ; (log sigma corpus, log densite de fond) = -0.590
+      TCRdist                                  1.5284
+      1 sigma du corpus                        1.6702  delta +0.1418  [+0.0079 ; +0.3016]
+      2 sigma du fond externe                  1.6666  delta +0.1382  [+0.0149 ; +0.2736]
+      3 densite du CORPUS (comptage)           1.3576  delta -0.1708  [-0.5891 ; +0.2523]   <-- contient zero
+      4 densite du FOND (comptage)             1.3202  delta -0.2082  [-0.5368 ; +0.1186]   <-- contient zero
+      5 enrichissement TCRNET (sens direct)    1.1728  delta -0.3556  [-0.6628 ; -0.0261]   <-- IC entierement negatif
+      6 enrichissement TCRNET (sens inverse)   0.8083  delta -0.7201  [-1.1178 ; -0.3211]   <-- IC entierement negatif
+      7 rapport des rayons corpus/fond         1.5360  delta +0.0076  [-0.1464 ; +0.1802]   <-- contient zero
+      8 rapport des rayons fond/corpus         0.7917  delta -0.7366  [-1.1216 ; -0.3706]   <-- IC entierement negatif
+
+  --- rayon 1.2 R = 52.1538 : n_obs median 126, n_fond median 131, attendu median 89.5, enrichissement median 1.17 ---
+      Spearman(log sigma corpus, log enrichissement) = -0.550 ; (log sigma corpus, log densite de fond) = -0.554
+      TCRdist                                  1.5284
+      1 sigma du corpus                        1.6702  delta +0.1418  [+0.0079 ; +0.3016]
+      2 sigma du fond externe                  1.6666  delta +0.1382  [+0.0149 ; +0.2736]
+      3 densite du CORPUS (comptage)           1.1254  delta -0.4030  [-0.8270 ; -0.0009]   <-- IC entierement negatif
+      4 densite du FOND (comptage)             1.0700  delta -0.4584  [-0.8203 ; -0.0987]   <-- IC entierement negatif
+      5 enrichissement TCRNET (sens direct)    1.3102  delta -0.2182  [-0.5912 ; +0.1555]   <-- contient zero
+      6 enrichissement TCRNET (sens inverse)   0.9030  delta -0.6254  [-1.0334 ; -0.2233]   <-- IC entierement negatif
+      7 rapport des rayons corpus/fond         1.5360  delta +0.0076  [-0.1464 ; +0.1802]   <-- contient zero
+      8 rapport des rayons fond/corpus         0.7917  delta -0.7366  [-1.1216 ; -0.3706]   <-- IC entierement negatif
+
+########## IMMREP22, protocole inductif, rayon R = 43.4615 ##########
+  ATDALMTGF    brut 0.8974  1:0.9407  2:0.9314  3:0.5473  4:0.6181  5:0.4902  6:0.7242  7:0.8885  8:0.8810
+  CINGVCWTV    brut 0.7885  1:0.8519  2:0.8700  3:0.5150  4:0.7529  5:0.3373  6:0.7423  7:0.7433  8:0.7928
+  GILGFVFTL    brut 0.9116  1:0.9239  2:0.9291  3:0.2981  4:0.7362  5:0.3722  6:0.8836  7:0.8902  8:0.8760
+  GLCTLVAML    brut 0.9809  1:0.9696  2:0.9849  3:0.4828  4:0.7014  5:0.5559  6:0.9470  7:0.9488  8:0.9502
+  GPRLGVRAT    brut 0.8182  1:0.8342  2:0.8806  3:0.6551  4:0.6203  5:0.5080  6:0.7504  7:0.7790  8:0.8556
+  HPVTKYIM     brut 0.8016  1:0.8376  2:0.8644  3:0.6751  4:0.7048  5:0.6342  6:0.6709  7:0.7782  8:0.7980
+  KSKRTPMGF    brut 0.9246  1:0.9681  2:0.9686  3:0.8182  4:0.7923  5:0.7723  6:0.7651  7:0.9150  8:0.9235
+  LLWNGPMAV    brut 0.8891  1:0.8551  2:0.8834  3:0.2111  4:0.2757  5:0.2922  6:0.8330  7:0.8533  8:0.9090
+  LTDEMIAQY    brut 0.7247  1:0.7515  2:0.7265  3:0.6475  4:0.4870  5:0.6621  6:0.5259  7:0.7376  8:0.6917
+  NLVPMVATV    brut 0.6354  1:0.7376  2:0.6917  3:0.6737  4:0.6770  5:0.5776  6:0.5485  7:0.6742  8:0.5936
+  NQKLIANQF    brut 0.4479  1:0.5136  2:0.5239  3:0.6854  4:0.6742  5:0.6582  6:0.3850  7:0.4714  8:0.4742
+  NYNYLYRLF    brut 0.9455  1:0.9227  2:0.9515  3:0.1439  4:0.7348  5:0.1561  6:0.9015  7:0.9136  8:0.9348
+  RAQAPPPSW    brut 0.8617  1:0.9037  2:0.9185  3:0.8272  4:0.9580  5:0.7012  6:0.9235  7:0.8296  8:0.9086
+  SPRWYFYYL    brut 0.7586  1:0.8208  2:0.8132  3:0.7159  4:0.6559  5:0.6049  6:0.5711  7:0.7504  8:0.7529
+  TPRVTGGGAM   brut 0.8670  1:0.9006  2:0.9050  3:0.4094  4:0.7515  5:0.3406  6:0.8114  7:0.8143  8:0.8860
+  TTDPSFLGRY   brut 0.7360  1:0.7659  2:0.7532  3:0.5082  4:0.4400  5:0.5549  6:0.6086  7:0.7529  8:0.7188
+  YLQPRTFLL    brut 0.7660  1:0.7728  2:0.7816  3:0.3160  4:0.4892  5:0.3427  6:0.7468  7:0.7194  8:0.7418
+
+  17 epitopes
+  brut                                     AUC 0.8091
+  1 sigma du corpus                        AUC 0.8394  delta +0.0303  ameliore 14/17  p = 0.002579
+  2 sigma du fond externe                  AUC 0.8457  delta +0.0366  ameliore 16/17  p = 7.629e-05
+  3 densite du CORPUS (comptage)           AUC 0.5370  delta -0.2720  ameliore  2/17  p = 0.0008392
+  4 densite du FOND (comptage)             AUC 0.6511  delta -0.1580  ameliore  3/17  p = 0.002579
+  5 enrichissement TCRNET (sens direct)    AUC 0.5036  delta -0.3055  ameliore  1/17  p = 0.0003815
+  6 enrichissement TCRNET (sens inverse)   AUC 0.7258  delta -0.0833  ameliore  1/17  p = 0.0003815
+  7 rapport des rayons corpus/fond         AUC 0.7917  delta -0.0174  ameliore  4/17  p = 0.02667
+  8 rapport des rayons fond/corpus         AUC 0.8052  delta -0.0039  ameliore  6/17  p = 0.5477

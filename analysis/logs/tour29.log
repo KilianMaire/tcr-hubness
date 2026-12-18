@@ -1,0 +1,39 @@
+fond externe : 15104 recepteurs apparies uniques, 14963 en cadre IMGT
+
+########## dextrameres ITRAP : 5722 recepteurs ; fond utilise 14959 (4 retires pour recouvrement) ##########
+  TCRdist                  1.3720
+  sigma du corpus          1.6178  delta +0.2457  IC blocs [-0.1274 ; +0.6974]   <-- contient zero
+  sigma du FOND externe    1.5146  delta +0.1425  IC blocs [+0.0356 ; +0.2801]
+
+########## VDJdb : 10214 recepteurs ; fond utilise 14954 (9 retires pour recouvrement) ##########
+  TCRdist                  1.4305
+  sigma du corpus          1.5516  delta +0.1211  IC blocs [+0.0054 ; +0.2595]
+  sigma du FOND externe    1.5486  delta +0.1181  IC blocs [+0.0092 ; +0.2397]
+
+########## McPAS-TCR : 543 recepteurs ; fond utilise 14959 (4 retires pour recouvrement) ##########
+  TCRdist                  0.9783
+  sigma du corpus          1.3675  delta +0.3892  IC blocs [-0.0714 ; +1.0076]   <-- contient zero
+  sigma du FOND externe    0.9822  delta +0.0039  IC blocs [-0.1951 ; +0.2330]   <-- contient zero
+
+########## IMMREP22, sigma depuis le fond externe ##########
+  ATDALMTGF    0.8974 -> 0.9314  (+0.0340)
+  CINGVCWTV    0.7885 -> 0.8700  (+0.0816)
+  GILGFVFTL    0.9116 -> 0.9291  (+0.0176)
+  GLCTLVAML    0.9809 -> 0.9849  (+0.0040)
+  GPRLGVRAT    0.8182 -> 0.8806  (+0.0624)
+  HPVTKYIM     0.8016 -> 0.8644  (+0.0629)
+  KSKRTPMGF    0.9246 -> 0.9686  (+0.0440)
+  LLWNGPMAV    0.8891 -> 0.8834  (-0.0057)
+  LTDEMIAQY    0.7247 -> 0.7265  (+0.0018)
+  NLVPMVATV    0.6354 -> 0.6917  (+0.0563)
+  NQKLIANQF    0.4479 -> 0.5239  (+0.0761)
+  NYNYLYRLF    0.9455 -> 0.9515  (+0.0061)
+  RAQAPPPSW    0.8617 -> 0.9185  (+0.0568)
+  SPRWYFYYL    0.7586 -> 0.8132  (+0.0546)
+  TPRVTGGGAM   0.8670 -> 0.9050  (+0.0380)
+  TTDPSFLGRY   0.7360 -> 0.7532  (+0.0171)
+  YLQPRTFLL    0.7660 -> 0.7816  (+0.0156)
+
+  fond ampute de 357 recepteurs en moyenne (recouvrement avec le banc)
+  AUC moyenne : brut 0.8091, sigma du fond 0.8457 (+0.0366), ameliore 16/17, Wilcoxon p = 7.629e-05
+  rappel tour 23, sigma du corpus d'entrainement : 0,8394 (+0,0303)

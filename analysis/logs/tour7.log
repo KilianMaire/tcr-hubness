@@ -1,0 +1,6 @@
+positions IMGT disponibles : alpha 126, beta 128
+TCRdist (reference)        P@1=0.4990 P@10=0.4701 P@25=0.4539 base=0.3722
+contacts (frequence)       P@1=0.4776 P@10=0.4500 P@25=0.4375 delta=-0.0202 [-0.0245;-0.0159]  <-- IC exclut zero
+contacts ^0,5              P@1=0.4855 P@10=0.4599 P@25=0.4449 delta=-0.0102 [-0.0140;-0.0065]  <-- IC exclut zero
+contacts ^2                P@1=0.4598 P@10=0.4330 P@25=0.4178 delta=-0.0372 [-0.0426;-0.0317]  <-- IC exclut zero
+contacts, seuil 0,10       P@1=0.4876 P@10=0.4685 P@25=0.4530 delta=-0.0017 [-0.0058;+0.0024]

@@ -1,0 +1,60 @@
+
+########## A. paired and beta-only, mirroring tour 34 ##########
+
+-- dextrameres : 5722 recepteurs apparies, 3851 betas non ambigues
+  ecrit n10_dextrameres_apparie_brut                 n=5722
+  ecrit n10_dextrameres_apparie_corrige              n=5722
+  ok  delta_dextrameres_apparie                    tirages [-0.1469 ; +0.7750]  moyenne +0.2757   tour: +0.2734 [-0.1469 ; +0.7750]
+  ecrit n10_dextrameres_beta_brut                    n=3851
+  ecrit n10_dextrameres_beta_corrige                 n=3851
+  ok  delta_dextrameres_beta                       tirages [-0.1044 ; +0.1615]  moyenne +0.0289   tour: +0.0285 [-0.1044 ; +0.1615]
+
+-- VDJdb : 10214 recepteurs apparies, 8994 betas non ambigues
+  ecrit n10_VDJdb_apparie_brut                       n=10214
+  ecrit n10_VDJdb_apparie_corrige                    n=10214
+  ok  delta_VDJdb_apparie                          tirages [+0.0079 ; +0.3016]  moyenne +0.1502   tour: +0.1418 [+0.0079 ; +0.3016]
+  ecrit n10_VDJdb_beta_brut                          n=8994
+  ecrit n10_VDJdb_beta_corrige                       n=8994
+  ok  delta_VDJdb_beta                             tirages [-0.1709 ; +0.0926]  moyenne -0.0221   tour: -0.0223 [-0.1709 ; +0.0926]
+
+-- McPAS : 543 recepteurs apparies, 480 betas non ambigues
+  ecrit n10_McPAS_apparie_brut                       n=543
+  ecrit n10_McPAS_apparie_corrige                    n=543
+  ok  delta_McPAS_apparie                          tirages [+0.1068 ; +0.9634]  moyenne +0.5059   tour: +0.4957 [+0.1068 ; +0.9634]
+  ecrit n10_McPAS_beta_brut                          n=480
+  ecrit n10_McPAS_beta_corrige                       n=480
+  ok  delta_McPAS_beta                             tirages [+0.0076 ; +0.3695]  moyenne +0.1871   tour: +0.1829 [+0.0076 ; +0.3695]
+
+########## C. the neighbouring corrections, mirroring tour 24 ##########
+
+-- dextrameres : 10 blocs
+  ok  alt_dextrameres_echelle                      tirages [+0.1417 ; +0.3638]  moyenne +0.2483   tour: +0.2457 [+0.1417 ; +0.3638]
+  ok  alt_dextrameres_candidat                     tirages [+0.1417 ; +0.3638]  moyenne +0.2483   tour: +0.2457 [+0.1417 ; +0.3638]
+  ok  alt_dextrameres_nicdm                        tirages [+0.1378 ; +0.3798]  moyenne +0.2519   tour: +0.2486 [+0.1378 ; +0.3798]
+  ok  alt_dextrameres_proximite                    tirages [+0.1282 ; +0.3100]  moyenne +0.2163   tour: +0.2144 [+0.1282 ; +0.3100]
+  ok  alt_dextrameres_globale                      tirages [+0.1073 ; +0.2720]  moyenne +0.1854   tour: +0.1842 [+0.1073 ; +0.2720]
+
+-- VDJdb : 48 blocs
+  ok  alt_VDJdb_echelle                            tirages [+0.0734 ; +0.1965]  moyenne +0.1275   tour: +0.1211 [+0.0734 ; +0.1965]
+  ok  alt_VDJdb_candidat                           tirages [+0.0734 ; +0.1965]  moyenne +0.1275   tour: +0.1211 [+0.0734 ; +0.1965]
+  ok  alt_VDJdb_nicdm                              tirages [+0.0189 ; +0.1434]  moyenne +0.0743   tour: +0.0681 [+0.0189 ; +0.1434]
+  ok  alt_VDJdb_proximite                          tirages [+0.0820 ; +0.1766]  moyenne +0.1237   tour: +0.1183 [+0.0820 ; +0.1766]
+  ok  alt_VDJdb_globale                            tirages [+0.0396 ; +0.1143]  moyenne +0.0716   tour: +0.0687 [+0.0396 ; +0.1143]
+
+########## B. the four rival scales, mirroring tour 31 ##########
+
+-- dextrameres : 10 blocs
+  ok  ech_dextrameres_sigma                        tirages [-0.1274 ; +0.6974]  moyenne +0.2423   tour: +0.2457 [-0.1274 ; +0.6974]
+  ok  ech_dextrameres_Pgen_seul                    tirages [-0.7729 ; +0.0144]  moyenne -0.3632   tour: -0.3621 [-0.7729 ; +0.0144]
+  ok  ech_dextrameres_longueur_seule               tirages [+0.0231 ; +0.1660]  moyenne +0.0822   tour: +0.0814 [+0.0231 ; +0.1660]
+  ok  ech_dextrameres_sigma_ajustee_par_Pgenlongueur tirages [-0.7173 ; -0.0040]  moyenne -0.3272   tour: -0.3272 [-0.7173 ; -0.0040]
+  ok  ech_dextrameres_sigma_RESIDUELLE             tirages [-0.1452 ; +0.8780]  moyenne +0.3109   tour: +0.3163 [-0.1452 ; +0.8780]
+
+-- VDJdb : 48 blocs
+  ok  ech_VDJdb_sigma                              tirages [+0.0054 ; +0.2595]  moyenne +0.1295   tour: +0.1211 [+0.0054 ; +0.2595]
+  ok  ech_VDJdb_Pgen_seul                          tirages [-0.4867 ; +0.1121]  moyenne -0.1913   tour: -0.1959 [-0.4867 ; +0.1121]
+  ok  ech_VDJdb_longueur_seule                     tirages [+0.0041 ; +0.1291]  moyenne +0.0607   tour: +0.0585 [+0.0041 ; +0.1291]
+  ok  ech_VDJdb_sigma_ajustee_par_Pgenlongueur     tirages [-0.0104 ; +0.1653]  moyenne +0.0715   tour: +0.0702 [-0.0104 ; +0.1653]
+  ok  ech_VDJdb_sigma_RESIDUELLE                   tirages [-0.0440 ; +0.1923]  moyenne +0.0709   tour: +0.0653 [-0.0440 ; +0.1923]
+
+26 tirages ecrits dans /private/tmp/claude-501/-Users-fzd181/8107bb32-3cd2-4737-89ed-19556b6cdc3d/scratchpad/wt-tour36/analysis/draws

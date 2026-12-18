@@ -1,0 +1,23 @@
+  bloc CDR1   a : 7 emplacements
+  bloc CDR2   a : 8 emplacements
+  bloc CDR2.5 a : 6 emplacements
+  bloc CDR3   a : 23 emplacements
+  bloc CDR1   b : 6 emplacements
+  bloc CDR2   b : 7 emplacements
+  bloc CDR2.5 b : 5 emplacements
+  bloc CDR3   b : 24 emplacements
+donneurs : ['s1', 's2', 's3', 's4']
+
+pli 0: apprentissage ['s1', 's3'] (n=2190), test ['s2', 's4'] (n=3532)
+  depart TCRdist P@10 apprentissage = 0.2684
+  tour 0: P@10 apprentissage 0.2827 poids [5.0, 5.0, 2.0, 5.0, 5.0, 2.0, 0.5, 0.5]
+  tour 1: P@10 apprentissage 0.2883 poids [2.0, 5.0, 2.0, 5.0, 0.0, 3.0, 0.25, 0.0]
+  tour 2: P@10 apprentissage 0.2883 poids [2.0, 5.0, 2.0, 5.0, 0.0, 3.0, 0.25, 0.0]
+  TEST : TCRdist 0.6431 -> poids appris 0.6362 (-1.1 %)
+
+pli 1: apprentissage ['s2', 's4'] (n=3532), test ['s1', 's3'] (n=2190)
+  depart TCRdist P@10 apprentissage = 0.6431
+  tour 0: P@10 apprentissage 0.6573 poids [0.5, 1.0, 0.5, 3.0, 2.0, 2.0, 2.0, 2.0]
+  tour 1: P@10 apprentissage 0.6604 poids [1.0, 0.0, 0.5, 3.0, 2.0, 1.0, 3.0, 2.0]
+  tour 2: P@10 apprentissage 0.6643 poids [2.0, 0.25, 0.0, 3.0, 1.0, 0.25, 3.0, 2.0]
+  TEST : TCRdist 0.2684 -> poids appris 0.2571 (-4.2 %)

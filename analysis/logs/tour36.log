@@ -1,0 +1,35 @@
+
+==============================================================================
+ITRAP : 5722 recepteurs, 10 blocs
+  DEFAUT : valeurs non nulles rendues par echelle_globale 0 / 32741284 ; gain du temoin 0.8211 contre gain d'une matrice de zeros 0.8211 ; lignes consecutives de meme pMHC 32.2%
+  TCRdist                    gain 1.3720  asymetrie +1.2573  jamais tires   178
+  echelle locale k=20        gain 1.6178  asymetrie +0.2472  jamais tires    13
+  echelle GLOBALE corrigee   gain 1.5562  asymetrie +1.0701  jamais tires    76
+  NICDM k=20                 gain 1.6207  asymetrie +0.1499  jamais tires     6
+  TEMOIN tel que publie      gain 0.8211  asymetrie +23.8363  jamais tires  5710
+  globale corrigee moins TCRdist   +0.1842 [+0.0439 ; +0.3895]  exclut zero
+  LOCALE moins globale corrigee    +0.0616 [-0.2071 ; +0.3881]  CONTIENT ZERO
+
+==============================================================================
+VDJdb : 10214 recepteurs, 48 blocs
+  DEFAUT : valeurs non nulles rendues par echelle_globale 0 / 104325796 ; gain du temoin 3.6333 contre gain d'une matrice de zeros 3.6333 ; lignes consecutives de meme pMHC 99.6%
+  TCRdist                    gain 1.4305  asymetrie +1.3250  jamais tires   343
+  echelle locale k=20        gain 1.5516  asymetrie +0.3090  jamais tires    22
+  echelle GLOBALE corrigee   gain 1.4992  asymetrie +1.1833  jamais tires   150
+  NICDM k=20                 gain 1.4986  asymetrie +0.2487  jamais tires    11
+  TEMOIN tel que publie      gain 3.6333  asymetrie +31.8850  jamais tires 10202
+  globale corrigee moins TCRdist   +0.0687 [+0.0078 ; +0.1424]  exclut zero
+  LOCALE moins globale corrigee    +0.0524 [-0.0377 ; +0.1525]  CONTIENT ZERO
+
+==============================================================================
+McPAS : 543 recepteurs, 5 blocs
+  DEFAUT : valeurs non nulles rendues par echelle_globale 0 / 294849 ; gain du temoin 0.9575 contre gain d'une matrice de zeros 0.9575 ; lignes consecutives de meme pMHC 40.8%
+  TCRdist                    gain 0.9783  asymetrie +1.4955  jamais tires    13
+  echelle locale k=20        gain 1.3675  asymetrie +0.1347  jamais tires     2
+  echelle GLOBALE corrigee   gain 1.0198  asymetrie +0.9570  jamais tires     3
+  NICDM k=20                 gain 1.4866  asymetrie +0.2467  jamais tires     0
+  TEMOIN tel que publie      gain 0.9575  asymetrie +7.1496  jamais tires   531
+  globale corrigee moins TCRdist   +0.0415 [-0.0656 ; +0.1442]  CONTIENT ZERO
+  LOCALE moins globale corrigee    +0.3477 [-0.0443 ; +0.9340]  CONTIENT ZERO
+
+ecrit /private/tmp/claude-501/-Users-fzd181/8107bb32-3cd2-4737-89ed-19556b6cdc3d/scratchpad/wt-tour36/analysis/tables/tour36_temoin_global.csv

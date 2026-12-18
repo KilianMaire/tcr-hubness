@@ -1,0 +1,18 @@
+
+########## C. the neighbouring corrections, mirroring tour 24 ##########
+
+-- dextrameres : 10 blocs
+  ok  alt_dextrameres_echelle                      tirages [+0.1417 ; +0.3638]  moyenne +0.2483   tour: +0.2457 [+0.1417 ; +0.3638]
+  ok  alt_dextrameres_candidat                     tirages [+0.1417 ; +0.3638]  moyenne +0.2483   tour: +0.2457 [+0.1417 ; +0.3638]
+  ok  alt_dextrameres_nicdm                        tirages [+0.1378 ; +0.3798]  moyenne +0.2519   tour: +0.2486 [+0.1378 ; +0.3798]
+  ok  alt_dextrameres_proximite                    tirages [+0.1282 ; +0.3100]  moyenne +0.2163   tour: +0.2144 [+0.1282 ; +0.3100]
+  ok  alt_dextrameres_globale                      tirages [+0.1073 ; +0.2720]  moyenne +0.1854   tour: +0.1842 [+0.1073 ; +0.2720]
+
+-- VDJdb : 48 blocs
+  ok  alt_VDJdb_echelle                            tirages [+0.0734 ; +0.1965]  moyenne +0.1275   tour: +0.1211 [+0.0734 ; +0.1965]
+  ok  alt_VDJdb_candidat                           tirages [+0.0734 ; +0.1965]  moyenne +0.1275   tour: +0.1211 [+0.0734 ; +0.1965]
+  ok  alt_VDJdb_nicdm                              tirages [+0.0189 ; +0.1434]  moyenne +0.0743   tour: +0.0681 [+0.0189 ; +0.1434]
+  ok  alt_VDJdb_proximite                          tirages [+0.0820 ; +0.1766]  moyenne +0.1237   tour: +0.1183 [+0.0820 ; +0.1766]
+  ok  alt_VDJdb_globale                            tirages [+0.0396 ; +0.1143]  moyenne +0.0716   tour: +0.0687 [+0.0396 ; +0.1143]
+
+10 tirages ecrits dans /Users/fzd181/tcr-hubness/analysis/draws

@@ -1,0 +1,8 @@
+reference construite
+alignement construit
+TCRdist (cadre IMGT)         P@1=0.4990 P@10=0.4701 delta=+0.0000 [+0.0000;+0.0000]
+1. CDR3 aligne               P@1=0.4916 P@10=0.4756 delta=+0.0054 [+0.0020;+0.0090]  <-- IC exclut zero
+2. echelle locale            P@1=0.4897 P@10=0.4687 delta=-0.0015 [-0.0058;+0.0027]
+3. fusion rangs alpha/beta   P@1=0.4813 P@10=0.4639 delta=-0.0063 [-0.0100;-0.0025]  <-- IC exclut zero
+4. aligne + echelle locale   P@1=0.4879 P@10=0.4739 delta=+0.0037 [-0.0008;+0.0082]
+5. aligne + fusion + echelle P@1=0.4944 P@10=0.4696 delta=-0.0005 [-0.0049;+0.0039]

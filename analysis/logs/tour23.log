@@ -1,0 +1,25 @@
+  ATDALMTGF    n_test= 155 pos_train= 104 AUC 0.8974 -> 0.9407  (+0.0432)
+  CINGVCWTV    n_test= 273 pos_train= 183 AUC 0.7885 -> 0.8519  (+0.0635)
+  GILGFVFTL    n_test= 810 pos_train= 544 AUC 0.9116 -> 0.9239  (+0.0123)
+  GLCTLVAML    n_test= 220 pos_train= 146 AUC 0.9809 -> 0.9696  (-0.0114)
+  GPRLGVRAT    n_test=  62 pos_train=  40 AUC 0.8182 -> 0.8342  (+0.0160)
+  HPVTKYIM     n_test=  71 pos_train=  48 AUC 0.8016 -> 0.8376  (+0.0360)
+  KSKRTPMGF    n_test= 129 pos_train=  85 AUC 0.9246 -> 0.9681  (+0.0435)
+  LLWNGPMAV    n_test= 282 pos_train= 188 AUC 0.8891 -> 0.8551  (-0.0340)
+  LTDEMIAQY    n_test= 148 pos_train= 100 AUC 0.7247 -> 0.7515  (+0.0268)
+  NLVPMVATV    n_test= 407 pos_train= 274 AUC 0.6354 -> 0.7376  (+0.1022)
+  NQKLIANQF    n_test=  86 pos_train=  56 AUC 0.4479 -> 0.5136  (+0.0657)
+  NYNYLYRLF    n_test=  67 pos_train=  44 AUC 0.9455 -> 0.9227  (-0.0227)
+  RAQAPPPSW    n_test=  54 pos_train=  36 AUC 0.8617 -> 0.9037  (+0.0420)
+  SPRWYFYYL    n_test= 140 pos_train=  92 AUC 0.7586 -> 0.8208  (+0.0621)
+  TPRVTGGGAM   n_test=  69 pos_train=  45 AUC 0.8670 -> 0.9006  (+0.0336)
+  TTDPSFLGRY   n_test= 290 pos_train= 193 AUC 0.7360 -> 0.7659  (+0.0298)
+  YLQPRTFLL    n_test= 398 pos_train= 267 AUC 0.7660 -> 0.7728  (+0.0068)
+
+=== IMMREP22, 17 epitopes, plus proche positif ===
+  AUC moyenne, distance brute      : 0.8091
+  AUC moyenne, avec echelle locale : 0.8394
+  delta moyen +0.0303 ; ameliore sur 14/17 epitopes
+  Wilcoxon apparie sur les epitopes : p = 0.002579
+
+  repere publie : tcrdist3 0,8403 (3e sur 22), meilleur tcrexab 0,8473, hasard 0,4901
